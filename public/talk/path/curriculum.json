@@ -1,0 +1,3824 @@
+[
+  {
+    "id": "T001",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "만났을 때 인사하기",
+    "band": "초3–4",
+    "standard": "[4영02-10]",
+    "focus": "참여·예절",
+    "level": "Pre-A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [],
+    "mode": "talk",
+    "checks": [
+      "상대가 인사한 상황을 알아챔",
+      "인사말로 응답함"
+    ],
+    "idea": "상대가 방금 한 인사말을 떠올려 봐.",
+    "easy": "Say hi.",
+    "words": "Hello",
+    "A": {
+      "topic": "첫 만남",
+      "setup": "",
+      "ask": "Hi! I'm Mia.",
+      "secondTurn": null,
+      "example": "Hi, Mia!"
+    },
+    "B": {
+      "topic": "아침 수업",
+      "setup": "",
+      "ask": "Good morning, everyone!",
+      "secondTurn": null,
+      "example": "Good morning!"
+    }
+  },
+  {
+    "id": "T002",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "가상의 이름으로 소개하기",
+    "band": "초3–4",
+    "standard": "[4영02-05]",
+    "focus": "소개·묘사",
+    "level": "Pre-A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T001"
+    ],
+    "mode": "talk",
+    "checks": [
+      "가상 이름을 정함",
+      "그 이름이 자신을 가리키도록 말함"
+    ],
+    "idea": "내가 주인공이라면 어떤 이름일까?",
+    "easy": "Pick a name. Tell me.",
+    "words": "I'm …",
+    "A": {
+      "topic": "동아리",
+      "setup": "",
+      "ask": "Choose a pretend name. What should I call you?",
+      "secondTurn": null,
+      "example": "I'm Leo."
+    },
+    "B": {
+      "topic": "인형극",
+      "setup": "",
+      "ask": "You are a puppet. What's your name?",
+      "secondTurn": null,
+      "example": "My name is Pip."
+    }
+  },
+  {
+    "id": "T003",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "짧은 질문에 긍정이나 부정으로 답하기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "Pre-A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [],
+    "mode": "talk",
+    "checks": [
+      "질문에 맞게 긍정 또는 부정을 나타냄",
+      "표현 안에서 앞뒤 뜻이 일치함"
+    ],
+    "idea": "맞아 또는 아니야 중 네 생각을 골라 봐.",
+    "easy": "Yes or no?",
+    "words": "Yes • No",
+    "A": {
+      "topic": "공놀이",
+      "setup": "",
+      "ask": "Is your ball red? You decide.",
+      "secondTurn": null,
+      "example": "Yes, it is."
+    },
+    "B": {
+      "topic": "간식",
+      "setup": "",
+      "ask": "Do you want a banana?",
+      "secondTurn": null,
+      "example": "No, thanks."
+    }
+  },
+  {
+    "id": "T004",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "받은 도움에 감사하기",
+    "band": "초3–4",
+    "standard": "[4영02-10]",
+    "focus": "참여·예절",
+    "level": "Pre-A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T001"
+    ],
+    "mode": "talk",
+    "checks": [
+      "도움을 받은 상황에 반응함",
+      "감사를 담은 표현을 씀"
+    ],
+    "idea": "누가 나를 도와준 뒤 하는 말을 떠올려 봐.",
+    "easy": "What can you say when someone helps?",
+    "words": "Thanks",
+    "A": {
+      "topic": "교실",
+      "setup": "",
+      "ask": "Here is your pencil.",
+      "secondTurn": null,
+      "example": "Thank you!"
+    },
+    "B": {
+      "topic": "나들이",
+      "setup": "",
+      "ask": "I saved a seat for you.",
+      "secondTurn": null,
+      "example": "Thanks!"
+    }
+  },
+  {
+    "id": "T005",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "대화를 끝내며 작별하기",
+    "band": "초3–4",
+    "standard": "[4영02-10]",
+    "focus": "참여·예절",
+    "level": "Pre-A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T001"
+    ],
+    "mode": "talk",
+    "checks": [
+      "헤어질 시점을 파악함",
+      "마무리 인사로 차례를 끝냄"
+    ],
+    "idea": "다음 만남을 생각하며 인사해 봐.",
+    "easy": "Say goodbye.",
+    "words": "Bye",
+    "A": {
+      "topic": "수업",
+      "setup": "",
+      "ask": "Class is over. Bye!",
+      "secondTurn": null,
+      "example": "Bye!"
+    },
+    "B": {
+      "topic": "전화",
+      "setup": "",
+      "ask": "I have to hang up now. See you!",
+      "secondTurn": null,
+      "example": "See you later!"
+    }
+  },
+  {
+    "id": "T006",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "강한 박자를 살려 따라 말하기",
+    "band": "초3–4",
+    "standard": "[4영02-01]",
+    "focus": "말소리 모방",
+    "level": "A1",
+    "scale": "Phonological control",
+    "scaleKO": "말소리 조절",
+    "page": 133,
+    "prereq": [],
+    "mode": "sound",
+    "checks": [
+      "시범의 두드러진 박자를 재현함",
+      "낱말 순서를 유지함"
+    ],
+    "idea": "선생님이 힘을 준 곳에 손뼉을 쳐 봐.",
+    "easy": "Copy my strong beats.",
+    "words": "GO • STOP",
+    "A": {
+      "topic": "응원",
+      "setup": "",
+      "ask": "Listen and echo. GO, team, GO!",
+      "secondTurn": null,
+      "example": "Go, team, go!"
+    },
+    "B": {
+      "topic": "리듬",
+      "setup": "",
+      "ask": "Copy my beat. CLAP, clap, STOP!",
+      "secondTurn": null,
+      "example": "Clap, clap, stop!"
+    }
+  },
+  {
+    "id": "T007",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "묻는 말과 알리는 말의 억양 따라 하기",
+    "band": "초3–4",
+    "standard": "[4영02-01]",
+    "focus": "말소리 모방",
+    "level": "A1",
+    "scale": "Phonological control",
+    "scaleKO": "말소리 조절",
+    "page": 133,
+    "prereq": [
+      "T006"
+    ],
+    "mode": "sound",
+    "checks": [
+      "두 발화의 끝소리를 시범처럼 구별함",
+      "질문과 확인의 말투 차이가 들림"
+    ],
+    "idea": "같은 말도 끝소리가 어떻게 달라졌는지 들어 봐.",
+    "easy": "Copy the question and the answer.",
+    "words": "question • answer",
+    "A": {
+      "topic": "출발",
+      "setup": "",
+      "ask": "Echo both lines. Ready? Ready!",
+      "secondTurn": null,
+      "example": "Ready? Ready!"
+    },
+    "B": {
+      "topic": "물건 찾기",
+      "setup": "",
+      "ask": "Copy both lines. This one? This one!",
+      "secondTurn": null,
+      "example": "This one? This one!"
+    }
+  },
+  {
+    "id": "T008",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "지금 기분 말하기",
+    "band": "초3–4",
+    "standard": "[4영02-07]",
+    "focus": "자기 감정",
+    "level": "Pre-A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T001"
+    ],
+    "mode": "talk",
+    "checks": [
+      "자신의 상태를 나타내는 낱말을 말함",
+      "질문에서 묻는 때의 느낌으로 답함"
+    ],
+    "idea": "얼굴 표정 하나를 먼저 떠올려 봐.",
+    "easy": "How do you feel?",
+    "words": "happy • tired",
+    "A": {
+      "topic": "등교",
+      "setup": "",
+      "ask": "How do you feel today?",
+      "secondTurn": null,
+      "example": "Happy!"
+    },
+    "B": {
+      "topic": "휴식",
+      "setup": "",
+      "ask": "How do you feel after a nap?",
+      "secondTurn": null,
+      "example": "I'm sleepy."
+    }
+  },
+  {
+    "id": "T009",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "보이는 사물 이름 말하기",
+    "band": "초3–4",
+    "standard": "[4영02-04]",
+    "focus": "대상 보고 말하기",
+    "level": "Pre-A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [],
+    "mode": "talk",
+    "checks": [
+      "제시된 물건을 가리킴",
+      "알맞은 영어 이름을 말함"
+    ],
+    "idea": "물건을 보고 어디에 쓰는지 떠올려 봐.",
+    "easy": "Name it.",
+    "words": "a …",
+    "A": {
+      "topic": "문구",
+      "setup": "Show a pencil.",
+      "ask": "What's this?",
+      "secondTurn": null,
+      "example": "A pencil."
+    },
+    "B": {
+      "topic": "과일",
+      "setup": "Show an apple.",
+      "ask": "What is it?",
+      "secondTurn": null,
+      "example": "An apple."
+    }
+  },
+  {
+    "id": "T010",
+    "module": 1,
+    "moduleName": "첫 만남과 짧은 응답",
+    "title": "수량을 묻는 말에 답하기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "Pre-A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T009"
+    ],
+    "mode": "talk",
+    "checks": [
+      "제시된 수량에 맞게 답함",
+      "수 표현이 알아들을 수 있게 들림"
+    ],
+    "idea": "하나씩 짚으며 세어 봐.",
+    "easy": "Count them.",
+    "words": "one • two",
+    "A": {
+      "topic": "블록",
+      "setup": "Show three blocks.",
+      "ask": "How many blocks?",
+      "secondTurn": null,
+      "example": "Three."
+    },
+    "B": {
+      "topic": "과일",
+      "setup": "Show five apples.",
+      "ask": "How many apples?",
+      "secondTurn": null,
+      "example": "Five apples."
+    }
+  },
+  {
+    "id": "T011",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "사물의 색을 문장으로 묘사하기",
+    "band": "초3–4",
+    "standard": "[4영02-05]",
+    "focus": "소개·묘사",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T009"
+    ],
+    "mode": "talk",
+    "checks": [
+      "대상이 무엇인지 분명함",
+      "색을 짧은 문장에 담음"
+    ],
+    "idea": "물건과 색을 연결해 봐.",
+    "easy": "What color is it?",
+    "words": "It's …",
+    "A": {
+      "topic": "가방",
+      "setup": "",
+      "ask": "Imagine a bag. What color is it?",
+      "secondTurn": null,
+      "example": "It's blue."
+    },
+    "B": {
+      "topic": "동물",
+      "setup": "",
+      "ask": "Imagine a bird. Tell me its color.",
+      "secondTurn": null,
+      "example": "The bird is yellow."
+    }
+  },
+  {
+    "id": "T012",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "크기와 모양을 함께 묘사하기",
+    "band": "초3–4",
+    "standard": "[4영02-05]",
+    "focus": "소개·묘사",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T011"
+    ],
+    "mode": "talk",
+    "checks": [
+      "크기를 나타냄",
+      "형태를 나타냄"
+    ],
+    "idea": "얼마나 큰지와 어떻게 생겼는지를 생각해 봐.",
+    "easy": "Big or small? What shape?",
+    "words": "round • square",
+    "A": {
+      "topic": "장난감",
+      "setup": "",
+      "ask": "Tell me the size and shape of a toy ball.",
+      "secondTurn": null,
+      "example": "It's small and round."
+    },
+    "B": {
+      "topic": "도형",
+      "setup": "",
+      "ask": "Describe a window's size and shape.",
+      "secondTurn": null,
+      "example": "It's big and square."
+    }
+  },
+  {
+    "id": "T013",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "가상 인물과 관계 소개하기",
+    "band": "초3–4",
+    "standard": "[4영02-05]",
+    "focus": "소개·묘사",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T002"
+    ],
+    "mode": "talk",
+    "checks": [
+      "인물을 이름으로 지칭함",
+      "가상의 관계를 알림"
+    ],
+    "idea": "이름 뒤에 나와 어떤 사이인지 붙여 봐.",
+    "easy": "Who is this? Who are they to you?",
+    "words": "This is … • my …",
+    "A": {
+      "topic": "친구",
+      "setup": "",
+      "ask": "Meet Kim, your pretend teammate. Introduce Kim.",
+      "secondTurn": null,
+      "example": "This is Kim, my teammate."
+    },
+    "B": {
+      "topic": "가족극",
+      "setup": "",
+      "ask": "Jo is your cousin in the play. Introduce Jo.",
+      "secondTurn": null,
+      "example": "This is my cousin Jo."
+    }
+  },
+  {
+    "id": "T014",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "가지고 있는 물건 말하기",
+    "band": "초3–4",
+    "standard": "[4영02-05]",
+    "focus": "소개·묘사",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T009"
+    ],
+    "mode": "talk",
+    "checks": [
+      "소지한 사람이나 장소를 드러냄",
+      "구체적인 물건을 말함"
+    ],
+    "idea": "가방 안 물건 하나를 꺼낸다고 생각해 봐.",
+    "easy": "Tell me one thing you have.",
+    "words": "I have …",
+    "A": {
+      "topic": "필통",
+      "setup": "",
+      "ask": "What's in your pencil case?",
+      "secondTurn": null,
+      "example": "I have two pens."
+    },
+    "B": {
+      "topic": "소풍",
+      "setup": "",
+      "ask": "What do you have for the picnic?",
+      "secondTurn": null,
+      "example": "I've got a lunch box."
+    }
+  },
+  {
+    "id": "T015",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "할 수 있는 행동 소개하기",
+    "band": "초3–4",
+    "standard": "[4영02-05]",
+    "focus": "소개·묘사",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T002"
+    ],
+    "mode": "talk",
+    "checks": [
+      "자기 능력임을 표현함",
+      "할 수 있는 행동을 특정함"
+    ],
+    "idea": "직접 해 본 행동을 골라 봐.",
+    "easy": "What can you do?",
+    "words": "I can …",
+    "A": {
+      "topic": "운동",
+      "setup": "",
+      "ask": "What sport can you play?",
+      "secondTurn": null,
+      "example": "I can play tennis."
+    },
+    "B": {
+      "topic": "음악",
+      "setup": "",
+      "ask": "What can you do in music class?",
+      "secondTurn": null,
+      "example": "I can sing."
+    }
+  },
+  {
+    "id": "T016",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "좋아하는 대상 말하기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T003"
+    ],
+    "mode": "talk",
+    "checks": [
+      "대상을 고름",
+      "좋아한다는 뜻을 표현함"
+    ],
+    "idea": "먹고 싶거나 함께 놀고 싶은 것을 떠올려 봐.",
+    "easy": "What do you like here?",
+    "words": "I like …",
+    "A": {
+      "topic": "간식",
+      "setup": "",
+      "ask": "What snack do you like?",
+      "secondTurn": null,
+      "example": "I like pizza."
+    },
+    "B": {
+      "topic": "동물",
+      "setup": "",
+      "ask": "Which animal do you like best?",
+      "secondTurn": null,
+      "example": "I love dogs."
+    }
+  },
+  {
+    "id": "T017",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "원하지 않는 대상 말하기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T016"
+    ],
+    "mode": "talk",
+    "checks": [
+      "대상을 밝힘",
+      "원하지 않는다는 뜻을 전달함"
+    ],
+    "idea": "싫어하거나 오늘은 하고 싶지 않은 것을 골라 봐.",
+    "easy": "What don't you want?",
+    "words": "I don't want …",
+    "A": {
+      "topic": "음식",
+      "setup": "",
+      "ask": "Which food would you rather not eat?",
+      "secondTurn": null,
+      "example": "I don't like onions."
+    },
+    "B": {
+      "topic": "취미",
+      "setup": "",
+      "ask": "What activity would you skip?",
+      "secondTurn": null,
+      "example": "I'd skip skating."
+    }
+  },
+  {
+    "id": "T018",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "눈앞에서 하는 동작 말하기",
+    "band": "초3–4",
+    "standard": "[4영02-04]",
+    "focus": "대상 보고 말하기",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T015"
+    ],
+    "mode": "talk",
+    "checks": [
+      "행동하는 사람을 가리킴",
+      "지금 시범 보인 동작을 말함"
+    ],
+    "idea": "몸이나 손의 움직임을 봐.",
+    "easy": "What am I doing?",
+    "words": "You are …ing",
+    "A": {
+      "topic": "체육",
+      "setup": "Mime jumping.",
+      "ask": "What am I doing?",
+      "secondTurn": null,
+      "example": "You're jumping."
+    },
+    "B": {
+      "topic": "미술",
+      "setup": "Mime drawing.",
+      "ask": "What am I doing now?",
+      "secondTurn": null,
+      "example": "You're drawing."
+    }
+  },
+  {
+    "id": "T019",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "활동 시각 알려 주기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T010"
+    ],
+    "mode": "talk",
+    "checks": [
+      "주어진 시각을 맞게 찾음",
+      "언제인지 알아들을 수 있게 전함"
+    ],
+    "idea": "활동과 함께 들은 숫자를 기억해 봐.",
+    "easy": "What time?",
+    "words": "at …",
+    "A": {
+      "topic": "점심",
+      "setup": "",
+      "ask": "Lunch is at twelve. When is lunch?",
+      "secondTurn": null,
+      "example": "It's at twelve."
+    },
+    "B": {
+      "topic": "독서",
+      "setup": "",
+      "ask": "Story time starts at four. What time is it on?",
+      "secondTurn": null,
+      "example": "At four o'clock."
+    }
+  },
+  {
+    "id": "T020",
+    "module": 2,
+    "moduleName": "나와 주변 묘사하기",
+    "title": "두 가지 정보로 자기소개하기",
+    "band": "초3–4",
+    "standard": "[4영02-05]",
+    "focus": "소개·묘사",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T013",
+      "T016"
+    ],
+    "mode": "talk",
+    "checks": [
+      "가상 이름으로 소개함",
+      "취향이나 재능 한 가지를 덧붙임"
+    ],
+    "idea": "이름 한 가지와 취미나 재능 한 가지를 이어 봐.",
+    "easy": "Pick a name. Say one more thing about you.",
+    "words": "I'm … • I …",
+    "A": {
+      "topic": "새 모둠",
+      "setup": "",
+      "ask": "Use a made-up name and tell us what you like.",
+      "secondTurn": null,
+      "example": "I'm Sam. I like puzzles."
+    },
+    "B": {
+      "topic": "학교 축제",
+      "setup": "",
+      "ask": "Pick a stage name and tell us one talent.",
+      "secondTurn": null,
+      "example": "I'm Sky. I can dance."
+    }
+  },
+  {
+    "id": "T021",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "한 단계 행동 지시하기",
+    "band": "초3–4",
+    "standard": "[4영02-06]",
+    "focus": "행동 지시",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T015"
+    ],
+    "mode": "talk",
+    "checks": [
+      "요구하는 행동이 맞음",
+      "대상이나 신체 부위를 분명히 함"
+    ],
+    "idea": "무엇을 어떻게 움직여야 할까?",
+    "easy": "Tell me what to do.",
+    "words": "Open • Raise",
+    "A": {
+      "topic": "교실",
+      "setup": "",
+      "ask": "Tell me to open my book.",
+      "secondTurn": null,
+      "example": "Open your book, please."
+    },
+    "B": {
+      "topic": "체육",
+      "setup": "",
+      "ask": "Tell me to raise my hand.",
+      "secondTurn": null,
+      "example": "Raise your hand."
+    }
+  },
+  {
+    "id": "T022",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "위치가 포함된 지시하기",
+    "band": "초3–4",
+    "standard": "[4영02-06]",
+    "focus": "행동 지시",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T021"
+    ],
+    "mode": "talk",
+    "checks": [
+      "옮길 물체를 밝힘",
+      "도착 위치를 맞게 지정함"
+    ],
+    "idea": "옮길 것과 놓을 곳을 짚어 봐.",
+    "easy": "Tell me what goes where.",
+    "words": "Put … • under • in",
+    "A": {
+      "topic": "책상",
+      "setup": "",
+      "ask": "Tell me to put a pen under a book.",
+      "secondTurn": null,
+      "example": "Put the pen under the book."
+    },
+    "B": {
+      "topic": "정리",
+      "setup": "",
+      "ask": "Tell me to put a ball in a box.",
+      "secondTurn": null,
+      "example": "Put the ball in the box."
+    }
+  },
+  {
+    "id": "T023",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "필요한 물건 요청하기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "A1",
+    "scale": "Obtaining goods and services",
+    "scaleKO": "물품·서비스 이용",
+    "page": 77,
+    "prereq": [
+      "T014"
+    ],
+    "mode": "talk",
+    "checks": [
+      "필요한 물건을 말함",
+      "상대에게 달라는 의도가 드러남"
+    ],
+    "idea": "지금 손에 없는 것을 부탁해 봐.",
+    "easy": "Ask for it.",
+    "words": "Can I have …?",
+    "A": {
+      "topic": "문구",
+      "setup": "",
+      "ask": "You need a pencil. Ask me for one.",
+      "secondTurn": null,
+      "example": "Can I have a pencil?"
+    },
+    "B": {
+      "topic": "매점",
+      "setup": "",
+      "ask": "You want some water. Ask the seller.",
+      "secondTurn": null,
+      "example": "Water, please."
+    }
+  },
+  {
+    "id": "T024",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "제안을 정중하게 수락하기",
+    "band": "초3–4",
+    "standard": "[4영02-10]",
+    "focus": "참여·예절",
+    "level": "A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T003"
+    ],
+    "mode": "talk",
+    "checks": [
+      "수락 의사를 표시함",
+      "상대의 호의에 예의 있게 반응함"
+    ],
+    "idea": "좋다는 말에 고마움도 담아 봐.",
+    "easy": "Say yes nicely.",
+    "words": "Yes • please",
+    "A": {
+      "topic": "놀이",
+      "setup": "",
+      "ask": "Would you like to play with us?",
+      "secondTurn": null,
+      "example": "Yes, please!"
+    },
+    "B": {
+      "topic": "간식",
+      "setup": "",
+      "ask": "Would you like some juice?",
+      "secondTurn": null,
+      "example": "Yes, thank you."
+    }
+  },
+  {
+    "id": "T025",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "부담 없이 거절하기",
+    "band": "초3–4",
+    "standard": "[4영02-10]",
+    "focus": "참여·예절",
+    "level": "A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T017"
+    ],
+    "mode": "talk",
+    "checks": [
+      "원하지 않음을 분명히 함",
+      "상대에게 무례하지 않게 마무리함"
+    ],
+    "idea": "상대가 속상하지 않게 안 된다고 말해 봐.",
+    "easy": "Say no nicely.",
+    "words": "No • thanks",
+    "A": {
+      "topic": "교환",
+      "setup": "",
+      "ask": "You want to keep your sticker. Trade with me?",
+      "secondTurn": null,
+      "example": "No, thanks."
+    },
+    "B": {
+      "topic": "초대",
+      "setup": "",
+      "ask": "You need a rest. Want to run with me?",
+      "secondTurn": null,
+      "example": "Not now, thank you."
+    }
+  },
+  {
+    "id": "T026",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "모르는 물건의 이름 묻기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T009"
+    ],
+    "mode": "talk",
+    "checks": [
+      "대상을 가리킴",
+      "이름을 알아내는 질문을 함"
+    ],
+    "idea": "그 물건을 가리키며 물어봐.",
+    "easy": "Ask what this is.",
+    "words": "What …?",
+    "A": {
+      "topic": "교실",
+      "setup": "Hold up a ruler.",
+      "ask": "Ask me its English name.",
+      "secondTurn": null,
+      "example": "What's this called?"
+    },
+    "B": {
+      "topic": "악기",
+      "setup": "Show a drum.",
+      "ask": "Ask me what it is.",
+      "secondTurn": null,
+      "example": "What is that?"
+    }
+  },
+  {
+    "id": "T027",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "이해하지 못했음을 알리기",
+    "band": "초3–4",
+    "standard": "[4영02-09]",
+    "focus": "매체·표현 전략",
+    "level": "A1",
+    "scale": "Asking for clarification",
+    "scaleKO": "명료화 요청",
+    "page": 89,
+    "prereq": [
+      "T003"
+    ],
+    "mode": "talk",
+    "checks": [
+      "이해하기 어려움을 밝힘",
+      "상대가 설명을 멈추거나 바꿀 단서를 줌"
+    ],
+    "idea": "모를 때는 모른다고 먼저 알려도 돼.",
+    "easy": "Tell me it's not clear.",
+    "words": "don't understand",
+    "A": {
+      "topic": "설명",
+      "setup": "",
+      "ask": "The rule is unclear. Tell me you don't understand.",
+      "secondTurn": null,
+      "example": "I don't understand."
+    },
+    "B": {
+      "topic": "놀이",
+      "setup": "",
+      "ask": "My directions confuse you. Let me know.",
+      "secondTurn": null,
+      "example": "I'm not sure what you mean."
+    }
+  },
+  {
+    "id": "T028",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "한 번 더 말해 달라고 하기",
+    "band": "초3–4",
+    "standard": "[4영02-09]",
+    "focus": "매체·표현 전략",
+    "level": "A1",
+    "scale": "Asking for clarification",
+    "scaleKO": "명료화 요청",
+    "page": 89,
+    "prereq": [
+      "T027"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대의 앞말을 대상으로 삼음",
+      "반복을 요청함"
+    ],
+    "idea": "못 들은 부분을 다시 듣고 싶다고 해 봐.",
+    "easy": "Ask me to say it again.",
+    "words": "again • please",
+    "A": {
+      "topic": "방송",
+      "setup": "",
+      "ask": "You missed the time. Ask me to repeat it.",
+      "secondTurn": null,
+      "example": "Again, please?"
+    },
+    "B": {
+      "topic": "대화",
+      "setup": "",
+      "ask": "You didn't hear the animal's name. Ask again.",
+      "secondTurn": null,
+      "example": "Could you say that again?"
+    }
+  },
+  {
+    "id": "T029",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "같은 질문을 상대에게 돌려주기",
+    "band": "초3–4",
+    "standard": "[4영02-08]",
+    "focus": "주요 정보 문답",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T016"
+    ],
+    "mode": "talk",
+    "checks": [
+      "자신의 답을 말함",
+      "같은 정보를 상대에게 되물음"
+    ],
+    "idea": "내 답을 마치고 상대 차례를 만들어 줘.",
+    "easy": "Tell me yours. Then ask me.",
+    "words": "What about …?",
+    "A": {
+      "topic": "좋아하는 색",
+      "setup": "",
+      "ask": "Tell me your favorite color, then ask me mine.",
+      "secondTurn": null,
+      "example": "I like red. What about you?"
+    },
+    "B": {
+      "topic": "스포츠",
+      "setup": "",
+      "ask": "Tell me your favorite sport, then ask me.",
+      "secondTurn": null,
+      "example": "I like soccer. What's your favorite sport?"
+    }
+  },
+  {
+    "id": "T030",
+    "module": 3,
+    "moduleName": "교실에서 대화 이어 가기",
+    "title": "사과하고 상대의 사과 받기",
+    "band": "초3–4",
+    "standard": "[4영02-10]",
+    "focus": "참여·예절",
+    "level": "A1",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T004",
+      "T023"
+    ],
+    "mode": "talk",
+    "checks": [
+      "자기 실수에 사과함",
+      "상대가 사과하면 받아 주는 말로 화답함"
+    ],
+    "idea": "먼저 사과하고 상대의 사과에도 반응해 봐.",
+    "easy": "Say sorry. Then I'll say sorry. Answer me.",
+    "words": "sorry • okay",
+    "A": {
+      "topic": "교실",
+      "setup": "",
+      "ask": "You bumped my desk. Apologize.",
+      "secondTurn": "Now let's switch. I'm sorry!",
+      "example": "Sorry! / That's okay."
+    },
+    "B": {
+      "topic": "운동장",
+      "setup": "",
+      "ask": "You stepped on my shoe. Apologize.",
+      "secondTurn": "Now let's switch. I'm sorry!",
+      "example": "I'm sorry. / It's all right."
+    }
+  },
+  {
+    "id": "T031",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "핵심 낱말에 강세를 주어 정정하기",
+    "band": "초5–6",
+    "standard": "[6영02-01]",
+    "focus": "강세·리듬·억양",
+    "level": "A1",
+    "scale": "Phonological control",
+    "scaleKO": "말소리 조절",
+    "page": 133,
+    "prereq": [
+      "T007"
+    ],
+    "mode": "sound",
+    "checks": [
+      "바로잡을 정보를 정확히 말함",
+      "바뀐 낱말이 소리로 두드러짐"
+    ],
+    "idea": "상대가 틀린 한 곳에만 힘을 줘 봐.",
+    "easy": "What's wrong? Say the right word louder.",
+    "words": "color • number",
+    "A": {
+      "topic": "색깔",
+      "setup": "Show a blue cup.",
+      "ask": "A red cup? Correct me.",
+      "secondTurn": null,
+      "example": "It's a BLUE cup."
+    },
+    "B": {
+      "topic": "숫자",
+      "setup": "Show two pens.",
+      "ask": "Three pens? Correct me.",
+      "secondTurn": null,
+      "example": "I have TWO pens."
+    }
+  },
+  {
+    "id": "T032",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "보이는 대상을 두 어구로 구별하기",
+    "band": "초5–6",
+    "standard": "[6영02-02]",
+    "focus": "관찰 후 낱말·어구 표현",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T009"
+    ],
+    "mode": "talk",
+    "checks": [
+      "대상 두 개를 모두 언급함",
+      "서로 구별되는 특징을 붙임"
+    ],
+    "idea": "두 물건의 다른 점 하나를 찾아 봐.",
+    "easy": "Name both. How are they different?",
+    "words": "long • short • green • red",
+    "A": {
+      "topic": "문구",
+      "setup": "Show long and short pencils.",
+      "ask": "Name both so I can tell them apart.",
+      "secondTurn": null,
+      "example": "A long pencil and a short pencil."
+    },
+    "B": {
+      "topic": "과일",
+      "setup": "Show green and red apples.",
+      "ask": "Which two apples do we have?",
+      "secondTurn": null,
+      "example": "A green apple and a red apple."
+    }
+  },
+  {
+    "id": "T033",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "활동의 시작 시각 질문하기",
+    "band": "초5–6",
+    "standard": "[6영02-07]",
+    "focus": "세부 정보 문답",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T019"
+    ],
+    "mode": "talk",
+    "checks": [
+      "어떤 활동인지 문맥상 분명함",
+      "시작하는 시각을 질문함"
+    ],
+    "idea": "날짜 말고 시계에서 확인할 것을 물어봐.",
+    "easy": "Ask when it starts.",
+    "words": "What time …?",
+    "A": {
+      "topic": "영화",
+      "setup": "",
+      "ask": "The show is on Friday. Find out the start time.",
+      "secondTurn": null,
+      "example": "What time does the show start?"
+    },
+    "B": {
+      "topic": "경기",
+      "setup": "",
+      "ask": "Our match is tomorrow. Ask for the start time.",
+      "secondTurn": null,
+      "example": "What time is the match?"
+    }
+  },
+  {
+    "id": "T034",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "습관의 빈도 묻고 답하기",
+    "band": "초5–6",
+    "standard": "[6영02-07]",
+    "focus": "세부 정보 문답",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T015"
+    ],
+    "mode": "talk",
+    "checks": [
+      "얼마나 자주 하는지 표현함",
+      "상대의 빈도도 질문함"
+    ],
+    "idea": "하루나 일주일 동안 몇 번일까?",
+    "easy": "How often? Ask me, too.",
+    "words": "every • once • twice",
+    "A": {
+      "topic": "독서",
+      "setup": "",
+      "ask": "How often do you read? Ask about my reading too.",
+      "secondTurn": null,
+      "example": "Every night. How often do you read?"
+    },
+    "B": {
+      "topic": "운동",
+      "setup": "",
+      "ask": "How often do you swim? Ask me too.",
+      "secondTurn": null,
+      "example": "Twice a week. How about you?"
+    }
+  },
+  {
+    "id": "T035",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "수량과 종류를 지정해 주문하기",
+    "band": "초5–6",
+    "standard": "[6영02-07]",
+    "focus": "세부 정보 문답",
+    "level": "A1",
+    "scale": "Obtaining goods and services",
+    "scaleKO": "물품·서비스 이용",
+    "page": 77,
+    "prereq": [
+      "T023"
+    ],
+    "mode": "talk",
+    "checks": [
+      "필요한 수량을 밝힘",
+      "품목과 종류를 모두 전달함"
+    ],
+    "idea": "몇 개이고 어떤 종류인지 함께 말해 봐.",
+    "easy": "Ask for the right kind and number.",
+    "words": "… please",
+    "A": {
+      "topic": "빵집",
+      "setup": "",
+      "ask": "Order two cheese rolls.",
+      "secondTurn": null,
+      "example": "Two cheese rolls, please."
+    },
+    "B": {
+      "topic": "학용품점",
+      "setup": "",
+      "ask": "Ask for three green notebooks.",
+      "secondTurn": null,
+      "example": "Can I get three green notebooks?"
+    }
+  },
+  {
+    "id": "T036",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "행동을 하기 전에 허락 구하기",
+    "band": "초5–6",
+    "standard": "[6영02-07]",
+    "focus": "세부 정보 문답",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T023"
+    ],
+    "mode": "talk",
+    "checks": [
+      "자신이 할 행동을 명시함",
+      "상대의 허락을 질문으로 구함"
+    ],
+    "idea": "상대가 괜찮다고 해야 할 수 있는 행동이야.",
+    "easy": "Ask if you can do it.",
+    "words": "Can I …?",
+    "A": {
+      "topic": "교실",
+      "setup": "",
+      "ask": "You want to open the window. Check with me first.",
+      "secondTurn": null,
+      "example": "Can I open the window?"
+    },
+    "B": {
+      "topic": "도서관",
+      "setup": "",
+      "ask": "You want to sit here. Ask first.",
+      "secondTurn": null,
+      "example": "May I sit here?"
+    }
+  },
+  {
+    "id": "T037",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "더 쉬운 말로 바꿔 달라고 하기",
+    "band": "초5–6",
+    "standard": "[6영02-09]",
+    "focus": "매체·창의적 표현",
+    "level": "A2",
+    "scale": "Asking for clarification",
+    "scaleKO": "명료화 요청",
+    "page": 89,
+    "prereq": [
+      "T027"
+    ],
+    "mode": "talk",
+    "checks": [
+      "설명을 바꿔 달라고 요청함",
+      "더 쉽게 설명해 달라는 방향을 밝힘"
+    ],
+    "idea": "같은 말 반복보다 쉬운 설명이 필요하다고 해 봐.",
+    "easy": "Ask me to use easy words.",
+    "words": "easier • simpler",
+    "A": {
+      "topic": "과학",
+      "setup": "",
+      "ask": "My science question is hard. Ask for easier words.",
+      "secondTurn": null,
+      "example": "Can you use easier words?"
+    },
+    "B": {
+      "topic": "체육",
+      "setup": "",
+      "ask": "That rule sounds difficult. Ask me to make it simpler.",
+      "secondTurn": null,
+      "example": "Can you explain it more simply?"
+    }
+  },
+  {
+    "id": "T038",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "잘 안 들린 정보 하나 확인하기",
+    "band": "초5–6",
+    "standard": "[6영02-07]",
+    "focus": "세부 정보 문답",
+    "level": "A2",
+    "scale": "Asking for clarification",
+    "scaleKO": "명료화 요청",
+    "page": 89,
+    "prereq": [
+      "T028"
+    ],
+    "mode": "talk",
+    "checks": [
+      "확인할 세부 정보를 정확히 반복함",
+      "맞는지 확인을 구함"
+    ],
+    "idea": "들은 내용 중 숫자나 장소만 골라 확인해 봐.",
+    "easy": "Check what you heard.",
+    "words": "Did you say …?",
+    "A": {
+      "topic": "버스",
+      "setup": "",
+      "ask": "We need bus fifteen. Check the number you heard.",
+      "secondTurn": null,
+      "example": "Did you say bus fifteen?"
+    },
+    "B": {
+      "topic": "모둠",
+      "setup": "",
+      "ask": "Meet us in Room B. Check the room.",
+      "secondTurn": null,
+      "example": "Room B, right?"
+    }
+  },
+  {
+    "id": "T039",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "상대의 답에서 새 정보 질문하기",
+    "band": "초5–6",
+    "standard": "[6영02-07]",
+    "focus": "세부 정보 문답",
+    "level": "A2",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T029"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대가 꺼낸 화제를 유지함",
+      "이미 주지 않은 정보를 질문함"
+    ],
+    "idea": "언제, 누구와, 어떤 종류인지 궁금한 걸 골라 봐.",
+    "easy": "Ask me one new thing about it.",
+    "words": "What kind • Which",
+    "A": {
+      "topic": "주말",
+      "setup": "",
+      "ask": "I baked a cake. Ask me something new about it.",
+      "secondTurn": null,
+      "example": "What kind of cake did you bake?"
+    },
+    "B": {
+      "topic": "취미",
+      "setup": "",
+      "ask": "I joined a club. Find out more.",
+      "secondTurn": null,
+      "example": "Which club did you join?"
+    }
+  },
+  {
+    "id": "T040",
+    "module": 4,
+    "moduleName": "생활 속 질문과 요청",
+    "title": "물건의 용도와 특징 소개하기",
+    "band": "초5–6",
+    "standard": "[6영02-04]",
+    "focus": "주변 인물·사물",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T012"
+    ],
+    "mode": "talk",
+    "checks": [
+      "보이는 특징을 설명함",
+      "그 물건의 쓰임을 연결함"
+    ],
+    "idea": "어떻게 생겼고 언제 쓰는지 떠올려 봐.",
+    "easy": "What is it like? What is it for?",
+    "words": "It's … • I use …",
+    "A": {
+      "topic": "우산",
+      "setup": "",
+      "ask": "Tell me about your umbrella and what you use it for.",
+      "secondTurn": null,
+      "example": "It's red. I use it in the rain."
+    },
+    "B": {
+      "topic": "물병",
+      "setup": "",
+      "ask": "Describe your water bottle and what you do with it.",
+      "secondTurn": null,
+      "example": "It's small. I carry water in it."
+    }
+  },
+  {
+    "id": "T041",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "기준물에 비춰 위치 알려 주기",
+    "band": "초5–6",
+    "standard": "[6영02-05]",
+    "focus": "위치·순서·방법",
+    "level": "A1",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T022"
+    ],
+    "mode": "talk",
+    "checks": [
+      "알맞은 기준물을 말함",
+      "둘 사이의 위치 관계를 맞게 전함"
+    ],
+    "idea": "가까운 물건부터 찾고 어느 쪽인지 말해 봐.",
+    "easy": "Where is it? Tell me what's near it.",
+    "words": "next to • behind",
+    "A": {
+      "topic": "방",
+      "setup": "Put a toy by a bag.",
+      "ask": "Where is the toy?",
+      "secondTurn": null,
+      "example": "It's next to the bag."
+    },
+    "B": {
+      "topic": "놀이터",
+      "setup": "Put a ball behind a box.",
+      "ask": "Where is the ball?",
+      "secondTurn": null,
+      "example": "It's behind the box."
+    }
+  },
+  {
+    "id": "T042",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "두 단계로 길 안내하기",
+    "band": "초5–6",
+    "standard": "[6영02-05]",
+    "focus": "위치·순서·방법",
+    "level": "A2",
+    "scale": "Giving information",
+    "scaleKO": "정보 제공",
+    "page": 63,
+    "prereq": [
+      "T041"
+    ],
+    "mode": "talk",
+    "checks": [
+      "이동 순서와 방향을 맞춤",
+      "어디서 방향을 바꿀지 알려 줌"
+    ],
+    "idea": "먼저 어디로 가고 무엇이 보일 때 꺾을까?",
+    "easy": "Tell me the way in two steps.",
+    "words": "first • turn",
+    "A": {
+      "topic": "학교",
+      "setup": "",
+      "ask": "Go straight and turn left at the gym. Guide the new kid.",
+      "secondTurn": null,
+      "example": "Go straight. Turn left at the gym."
+    },
+    "B": {
+      "topic": "공원",
+      "setup": "",
+      "ask": "Cross the bridge. Turn right at the tree. Guide me.",
+      "secondTurn": null,
+      "example": "Cross the bridge, then turn right at the tree."
+    }
+  },
+  {
+    "id": "T043",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "준비 과정을 순서대로 설명하기",
+    "band": "초5–6",
+    "standard": "[6영02-05]",
+    "focus": "위치·순서·방법",
+    "level": "A2",
+    "scale": "Giving information",
+    "scaleKO": "정보 제공",
+    "page": 63,
+    "prereq": [
+      "T021"
+    ],
+    "mode": "talk",
+    "checks": [
+      "서로 다른 두 행동을 제시함",
+      "실행할 순서를 분명하게 알림"
+    ],
+    "idea": "맨 먼저 할 일과 바로 다음 일을 떠올려 봐.",
+    "easy": "What do I do first? And next?",
+    "words": "first • then",
+    "A": {
+      "topic": "책가방",
+      "setup": "",
+      "ask": "How do you pack a school bag? Give two steps.",
+      "secondTurn": null,
+      "example": "First put in your books. Then zip it up."
+    },
+    "B": {
+      "topic": "간식",
+      "setup": "",
+      "ask": "How do you make jam toast? Give two steps.",
+      "secondTurn": null,
+      "example": "Toast the bread. Then spread jam on it."
+    }
+  },
+  {
+    "id": "T044",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "규칙과 금지 행동 설명하기",
+    "band": "초5–6",
+    "standard": "[6영02-05]",
+    "focus": "위치·순서·방법",
+    "level": "A2",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T043"
+    ],
+    "mode": "talk",
+    "checks": [
+      "해야 하는 행동을 제시함",
+      "하지 말아야 할 행동을 구분함"
+    ],
+    "idea": "해도 좋은 일과 안 되는 일을 나눠 봐.",
+    "easy": "Tell me one rule and one thing to avoid.",
+    "words": "Do … • Don't …",
+    "A": {
+      "topic": "도서관",
+      "setup": "",
+      "ask": "Tell a visitor one thing to do and one thing to avoid in a library.",
+      "secondTurn": null,
+      "example": "Speak quietly. Don't run."
+    },
+    "B": {
+      "topic": "박물관",
+      "setup": "",
+      "ask": "Give a museum visitor a rule and a warning.",
+      "secondTurn": null,
+      "example": "Stay with the group. Don't touch the art."
+    }
+  },
+  {
+    "id": "T045",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "하루 일과를 시각과 함께 말하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T019"
+    ],
+    "mode": "talk",
+    "checks": [
+      "평소 하는 행동을 말함",
+      "그 행동을 하는 때를 밝힘"
+    ],
+    "idea": "시계와 그때 하는 일을 짝지어 봐.",
+    "easy": "What do you do? At what time?",
+    "words": "I … at …",
+    "A": {
+      "topic": "등교 전",
+      "setup": "",
+      "ask": "What do you do before school, and when?",
+      "secondTurn": null,
+      "example": "I eat breakfast at seven."
+    },
+    "B": {
+      "topic": "방과 후",
+      "setup": "",
+      "ask": "What do you do after school, and when?",
+      "secondTurn": null,
+      "example": "I play outside at four."
+    }
+  },
+  {
+    "id": "T046",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "평일과 주말 일과 대비하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A2",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T045"
+    ],
+    "mode": "talk",
+    "checks": [
+      "서로 다른 두 시점을 구분함",
+      "일과의 차이를 설명함"
+    ],
+    "idea": "같은 시간대에 다르게 하는 일이 있을까?",
+    "easy": "What changes on the other day?",
+    "words": "on … • but",
+    "A": {
+      "topic": "아침",
+      "setup": "",
+      "ask": "How are your school mornings and Sunday mornings different?",
+      "secondTurn": null,
+      "example": "I get up early on school days but sleep late on Sundays."
+    },
+    "B": {
+      "topic": "저녁",
+      "setup": "",
+      "ask": "Compare Friday night with a school night.",
+      "secondTurn": null,
+      "example": "On Fridays I watch a movie. On school nights I read."
+    }
+  },
+  {
+    "id": "T047",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "끝난 경험 한 가지 말하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T015"
+    ],
+    "mode": "talk",
+    "checks": [
+      "완료된 과거 경험으로 표현함",
+      "한 일을 구체적으로 전함"
+    ],
+    "idea": "이미 끝난 일 한 가지를 골라 봐.",
+    "easy": "Tell me one thing you did.",
+    "words": "played • drew",
+    "A": {
+      "topic": "주말",
+      "setup": "",
+      "ask": "What did you do last weekend?",
+      "secondTurn": null,
+      "example": "I played soccer."
+    },
+    "B": {
+      "topic": "어제",
+      "setup": "",
+      "ask": "What did you do yesterday after school?",
+      "secondTurn": null,
+      "example": "I drew a robot."
+    }
+  },
+  {
+    "id": "T048",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "과거 경험에 배경 정보 더하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A2",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T047"
+    ],
+    "mode": "talk",
+    "checks": [
+      "과거에 한 일이나 간 곳을 전함",
+      "함께한 사람 또는 혼자였음을 덧붙임"
+    ],
+    "idea": "그날 옆에 누가 있었는지 떠올려 봐.",
+    "easy": "What did you do? Who was with you?",
+    "words": "went • with",
+    "A": {
+      "topic": "나들이",
+      "setup": "",
+      "ask": "Where did you go, and who went with you?",
+      "secondTurn": null,
+      "example": "I went to the zoo with my cousin."
+    },
+    "B": {
+      "topic": "학교 행사",
+      "setup": "",
+      "ask": "What did you do at the festival, and who joined you?",
+      "secondTurn": null,
+      "example": "I sang with my friends."
+    }
+  },
+  {
+    "id": "T049",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "앞으로 할 일과 시점 말하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T045"
+    ],
+    "mode": "talk",
+    "checks": [
+      "예정된 활동임을 드러냄",
+      "구체적인 시점을 붙임"
+    ],
+    "idea": "아직 오지 않은 날을 달력에서 골라 봐.",
+    "easy": "What will you do? When?",
+    "words": "I'll … • on • in",
+    "A": {
+      "topic": "방학",
+      "setup": "",
+      "ask": "What will you do during the break? When?",
+      "secondTurn": null,
+      "example": "I'll go camping in July."
+    },
+    "B": {
+      "topic": "주말",
+      "setup": "",
+      "ask": "What are your plans for this weekend? When?",
+      "secondTurn": null,
+      "example": "I'm going to paint on Sunday."
+    }
+  },
+  {
+    "id": "T050",
+    "module": 5,
+    "moduleName": "길 안내와 시간 표현",
+    "title": "약속에 빠진 두 정보 묻기",
+    "band": "초5–6",
+    "standard": "[6영02-07]",
+    "focus": "세부 정보 문답",
+    "level": "A2",
+    "scale": "Information exchange",
+    "scaleKO": "정보 교환",
+    "page": 78,
+    "prereq": [
+      "T033",
+      "T049"
+    ],
+    "mode": "talk",
+    "checks": [
+      "첫 번째로 필요한 정보를 물음",
+      "나머지 정보도 빠짐없이 질문함"
+    ],
+    "idea": "참여하려면 아직 무엇을 두 가지 더 알아야 할까?",
+    "easy": "Ask for both things you need to know.",
+    "words": "When • Where • What",
+    "A": {
+      "topic": "소풍",
+      "setup": "",
+      "ask": "We're having a picnic. Find out the time and place.",
+      "secondTurn": null,
+      "example": "When and where will we meet?"
+    },
+    "B": {
+      "topic": "연습",
+      "setup": "",
+      "ask": "We have drama practice. Ask about the room and what to bring.",
+      "secondTurn": null,
+      "example": "Which room is it in? What should I bring?"
+    }
+  },
+  {
+    "id": "T051",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "좋아하는 이유 한 가지 말하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A2",
+    "scale": "Informal discussion",
+    "scaleKO": "비공식 토의",
+    "page": 74,
+    "prereq": [
+      "T016"
+    ],
+    "mode": "talk",
+    "checks": [
+      "좋아하는 대상을 분명히 함",
+      "그 대상과 연결되는 이유를 한 가지 말함"
+    ],
+    "idea": "맛, 느낌, 같이 할 수 있는 일 중 하나만 생각해 봐.",
+    "easy": "Which one do you like? Why?",
+    "words": "I like … • because …",
+    "A": {
+      "topic": "간식",
+      "setup": "",
+      "ask": "What snack do you like, and why?",
+      "secondTurn": null,
+      "example": "I like pizza because it's cheesy."
+    },
+    "B": {
+      "topic": "동물",
+      "setup": "",
+      "ask": "Which animal do you like, and why?",
+      "secondTurn": null,
+      "example": "I love dogs. They make me laugh."
+    }
+  },
+  {
+    "id": "T052",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "상황과 내 감정 연결하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A2",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T008",
+      "T047"
+    ],
+    "mode": "talk",
+    "checks": [
+      "구체적인 감정을 말함",
+      "그 감정을 일으킨 상황을 연결함"
+    ],
+    "idea": "그날 어떤 일이 있어서 그런 마음이 들었을까?",
+    "easy": "How did you feel? Why?",
+    "words": "I felt … • because …",
+    "A": {
+      "topic": "발표",
+      "setup": "",
+      "ask": "How did you feel before a show? What made you feel that way?",
+      "secondTurn": null,
+      "example": "I was nervous. It was my first show."
+    },
+    "B": {
+      "topic": "경기",
+      "setup": "",
+      "ask": "How did you feel after a game? Why?",
+      "secondTurn": null,
+      "example": "I was proud because I scored."
+    }
+  },
+  {
+    "id": "T053",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "둘 중 하나를 골라 기준 설명하기",
+    "band": "초5–6",
+    "standard": "[6영02-06]",
+    "focus": "감정·의견·경험·계획",
+    "level": "A2",
+    "scale": "Informal discussion",
+    "scaleKO": "비공식 토의",
+    "page": 74,
+    "prereq": [
+      "T051"
+    ],
+    "mode": "talk",
+    "checks": [
+      "주어진 대안 중 하나를 선택함",
+      "상황에 맞는 선택 기준을 설명함"
+    ],
+    "idea": "지금 날씨에 무엇을 하면 더 편할까?",
+    "easy": "Pick one. Why is it good here?",
+    "words": "I'd pick … • so",
+    "A": {
+      "topic": "외출",
+      "setup": "",
+      "ask": "A park or a mall on a sunny day? Choose and explain.",
+      "secondTurn": null,
+      "example": "I'd pick the park. We can run outside."
+    },
+    "B": {
+      "topic": "교통",
+      "setup": "",
+      "ask": "Walk or take a bus in the rain? Why?",
+      "secondTurn": null,
+      "example": "I'd take a bus to stay dry."
+    }
+  },
+  {
+    "id": "T054",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "함께할 활동을 제안하고 의사 묻기",
+    "band": "초5–6",
+    "standard": "[6영02-10]",
+    "focus": "참여·협력",
+    "level": "A2",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T024",
+      "T049"
+    ],
+    "mode": "talk",
+    "checks": [
+      "함께할 행동을 제안함",
+      "상대가 선택할 기회를 줌"
+    ],
+    "idea": "우리 둘이 할 일을 고르고 괜찮은지 물어봐.",
+    "easy": "What can we do? Ask if I like your idea.",
+    "words": "Let's … • Want to …?",
+    "A": {
+      "topic": "쉬는 시간",
+      "setup": "",
+      "ask": "Suggest a break activity and see if I want to join.",
+      "secondTurn": null,
+      "example": "Let's draw. Want to join me?"
+    },
+    "B": {
+      "topic": "학급 행사",
+      "setup": "",
+      "ask": "Suggest a class party activity and check with me.",
+      "secondTurn": null,
+      "example": "We could sing. What do you think?"
+    }
+  },
+  {
+    "id": "T055",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "제안을 거절하고 다른 방법 제시하기",
+    "band": "초5–6",
+    "standard": "[6영02-10]",
+    "focus": "참여·협력",
+    "level": "A2",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T025",
+      "T054"
+    ],
+    "mode": "talk",
+    "checks": [
+      "원래 제안에 곤란함을 표시함",
+      "실행 가능한 대안을 제시함"
+    ],
+    "idea": "안 되는 일을 뺀 다른 선택을 떠올려 봐.",
+    "easy": "Say no. Give another idea.",
+    "words": "No thanks • How about …?",
+    "A": {
+      "topic": "운동",
+      "setup": "",
+      "ask": "I want to run, but your foot hurts. Suggest something else.",
+      "secondTurn": null,
+      "example": "No running for me today. How about cards?"
+    },
+    "B": {
+      "topic": "간식",
+      "setup": "",
+      "ask": "Let's have milk. You don't want milk. Offer another choice.",
+      "secondTurn": null,
+      "example": "No milk for me, thanks. Can we have water?"
+    }
+  },
+  {
+    "id": "T056",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "친구의 좋은 소식에 구체적으로 반응하기",
+    "band": "초5–6",
+    "standard": "[6영02-10]",
+    "focus": "참여·협력",
+    "level": "A2",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T004",
+      "T008"
+    ],
+    "mode": "talk",
+    "checks": [
+      "좋은 소식에 호의적으로 반응함",
+      "관련된 질문으로 대화를 이어 감"
+    ],
+    "idea": "기쁨을 나누고 더 궁금한 한 가지를 물어봐.",
+    "easy": "Say something nice. Ask about my news.",
+    "words": "Great • What • Who",
+    "A": {
+      "topic": "공연",
+      "setup": "",
+      "ask": "I got a part in the play! Respond and ask about it.",
+      "secondTurn": null,
+      "example": "Congratulations! Which part did you get?"
+    },
+    "B": {
+      "topic": "도전",
+      "setup": "",
+      "ask": "I learned to swim! React and ask me something.",
+      "secondTurn": null,
+      "example": "That's great! Who taught you?"
+    }
+  },
+  {
+    "id": "T057",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "속상한 친구에게 도움 제안하기",
+    "band": "초5–6",
+    "standard": "[6영02-10]",
+    "focus": "참여·협력",
+    "level": "A2",
+    "scale": "Conversation",
+    "scaleKO": "대화",
+    "page": 73,
+    "prereq": [
+      "T008",
+      "T054"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대의 어려움에 공감함",
+      "상황에 맞는 도움을 제안함"
+    ],
+    "idea": "먼저 마음을 알아주고 함께 할 일을 생각해 봐.",
+    "easy": "I'm upset. What could we do together?",
+    "words": "sorry • Can I help …?",
+    "A": {
+      "topic": "분실",
+      "setup": "",
+      "ask": "I lost my pencil case and I'm sad.",
+      "secondTurn": null,
+      "example": "I'm sorry. Can I help you look?"
+    },
+    "B": {
+      "topic": "실수",
+      "setup": "",
+      "ask": "I spilled my paint. I'm upset.",
+      "secondTurn": null,
+      "example": "Oh no. Shall I help you clean up?"
+    }
+  },
+  {
+    "id": "T058",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "모르는 단어를 쉬운 말로 풀기",
+    "band": "초5–6",
+    "standard": "[6영02-09]",
+    "focus": "매체·창의적 표현",
+    "level": "A2",
+    "scale": "Compensating",
+    "scaleKO": "우회 표현",
+    "page": 69,
+    "prereq": [
+      "T040"
+    ],
+    "mode": "talk",
+    "checks": [
+      "목표 단어 없이 설명함",
+      "정체를 짐작할 특징과 기능을 말함"
+    ],
+    "idea": "어떤 모양이고 무엇을 할 때 쓸까?",
+    "easy": "Don't say its name. What does it look like and do?",
+    "words": "It has … • You can …",
+    "A": {
+      "topic": "생활용품",
+      "setup": "",
+      "ask": "Describe a clock without saying its name.",
+      "secondTurn": null,
+      "example": "It's round. It tells us the time."
+    },
+    "B": {
+      "topic": "탈것",
+      "setup": "",
+      "ask": "Describe a bicycle without using its name.",
+      "secondTurn": null,
+      "example": "It has two wheels. You ride it."
+    }
+  },
+  {
+    "id": "T059",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "잘못 말한 정보를 스스로 고치기",
+    "band": "초5–6",
+    "standard": "[6영02-09]",
+    "focus": "매체·창의적 표현",
+    "level": "A2",
+    "scale": "Monitoring and repair",
+    "scaleKO": "점검과 수정",
+    "page": 70,
+    "prereq": [
+      "T038"
+    ],
+    "mode": "talk",
+    "checks": [
+      "앞말을 수정하는 신호를 보냄",
+      "의도한 새 정보로 정확히 교체함"
+    ],
+    "idea": "앞말을 멈추고 바른 정보로 바꿔 줘.",
+    "easy": "Fix the mistake. What did you mean?",
+    "words": "Sorry • I meant",
+    "A": {
+      "topic": "약속",
+      "setup": "",
+      "ask": "You said Tuesday. You meant Thursday. Fix your message.",
+      "secondTurn": null,
+      "example": "Sorry, I meant Thursday, not Tuesday."
+    },
+    "B": {
+      "topic": "주문",
+      "setup": "",
+      "ask": "You said two rolls but need three. Correct your order.",
+      "secondTurn": null,
+      "example": "Sorry, make that three rolls."
+    }
+  },
+  {
+    "id": "T060",
+    "module": 6,
+    "moduleName": "이유와 배려 전하기",
+    "title": "둘의 조건을 맞춰 약속 정하기",
+    "band": "초5–6",
+    "standard": "[6영02-10]",
+    "focus": "참여·협력",
+    "level": "A2",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T050",
+      "T055"
+    ],
+    "mode": "talk",
+    "checks": [
+      "두 조건을 모두 지킨 방안을 말함",
+      "상대의 동의를 확인함"
+    ],
+    "idea": "둘 다 가능한 선택만 남기고 물어봐.",
+    "easy": "What works for both of us? Ask me.",
+    "words": "Let's … • okay?",
+    "A": {
+      "topic": "만남",
+      "setup": "",
+      "ask": "I'm free after two. You leave at four. Suggest a time and check.",
+      "secondTurn": null,
+      "example": "Let's meet at three. Is that okay?"
+    },
+    "B": {
+      "topic": "활동",
+      "setup": "",
+      "ask": "We need a quiet indoor activity. Suggest one and check.",
+      "secondTurn": null,
+      "example": "How about reading inside together? Would you like that?"
+    }
+  },
+  {
+    "id": "T061",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "축약형을 써서 자연스럽게 전달하기",
+    "band": "중1–3",
+    "standard": "[9영02-01]",
+    "focus": "연음·축약",
+    "level": "A2",
+    "scale": "Phonological control",
+    "scaleKO": "말소리 조절",
+    "page": 133,
+    "prereq": [
+      "T031"
+    ],
+    "mode": "sound",
+    "checks": [
+      "두 낱말을 문맥에 맞게 축약해 발화함",
+      "듣는 이가 뜻을 알아들을 수 있음"
+    ],
+    "idea": "두 낱말을 짧게 붙여 읽을 자리를 찾아 봐.",
+    "easy": "Say it with two words joined.",
+    "words": "I'll • He's",
+    "A": {
+      "topic": "계획",
+      "setup": "",
+      "ask": "Tell me you will help. Use a short form.",
+      "secondTurn": null,
+      "example": "I'll help you."
+    },
+    "B": {
+      "topic": "상태",
+      "setup": "",
+      "ask": "Tell me he is ready. Use a short form.",
+      "secondTurn": null,
+      "example": "He's ready."
+    }
+  },
+  {
+    "id": "T062",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "낱말 경계를 연결해 말하기",
+    "band": "중1–3",
+    "standard": "[9영02-01]",
+    "focus": "연음·축약",
+    "level": "A2",
+    "scale": "Phonological control",
+    "scaleKO": "말소리 조절",
+    "page": 133,
+    "prereq": [
+      "T031"
+    ],
+    "mode": "sound",
+    "checks": [
+      "끝 자음과 다음 모음을 이어 발화함",
+      "낱말을 빠뜨리지 않고 뜻을 전달함"
+    ],
+    "idea": "자음 다음 모음을 이어서 한 덩어리로 말해 봐.",
+    "easy": "Say the words together without a break.",
+    "words": "… it …",
+    "A": {
+      "topic": "정리",
+      "setup": "",
+      "ask": "Say “Pick it up” in one smooth group.",
+      "secondTurn": null,
+      "example": "Pick it up."
+    },
+    "B": {
+      "topic": "음악",
+      "setup": "",
+      "ask": "Say “Turn it on” as one smooth group.",
+      "secondTurn": null,
+      "example": "Turn it on."
+    }
+  },
+  {
+    "id": "T063",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "시설의 기능과 이용 정보 안내하기",
+    "band": "중1–3",
+    "standard": "[9영02-03]",
+    "focus": "사실 정보",
+    "level": "A2",
+    "scale": "Giving information",
+    "scaleKO": "정보 제공",
+    "page": 63,
+    "prereq": [
+      "T040"
+    ],
+    "mode": "talk",
+    "checks": [
+      "시설에서 가능한 활동을 설명함",
+      "이용 시간 정보를 정확히 전함"
+    ],
+    "idea": "무엇을 언제 할 수 있는지 알려 줘.",
+    "easy": "What can I do there and when?",
+    "words": "You can … • until • from",
+    "A": {
+      "topic": "도서관",
+      "setup": "",
+      "ask": "The library lends books until five. Brief a visitor.",
+      "secondTurn": null,
+      "example": "You can borrow books here until five."
+    },
+    "B": {
+      "topic": "체육관",
+      "setup": "",
+      "ask": "The gym opens at nine for basketball. Tell a new student.",
+      "secondTurn": null,
+      "example": "You can play basketball in the gym from nine."
+    }
+  },
+  {
+    "id": "T064",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "두 대상의 공통점과 차이 설명하기",
+    "band": "중1–3",
+    "standard": "[9영02-03]",
+    "focus": "사실 정보",
+    "level": "A2",
+    "scale": "Giving information",
+    "scaleKO": "정보 제공",
+    "page": 63,
+    "prereq": [
+      "T046"
+    ],
+    "mode": "talk",
+    "checks": [
+      "공통된 특징 하나를 제시함",
+      "같은 기준으로 차이를 짚음"
+    ],
+    "idea": "같은 점을 먼저 말한 다음 도구나 방법을 비교해 봐.",
+    "easy": "What is the same? What is different?",
+    "words": "both • but",
+    "A": {
+      "topic": "교통",
+      "setup": "",
+      "ask": "Compare buses and trains. Give one similarity and one difference.",
+      "secondTurn": null,
+      "example": "Both carry people. Trains run on tracks, but buses use roads."
+    },
+    "B": {
+      "topic": "취미",
+      "setup": "",
+      "ask": "How are drawing and painting alike and different?",
+      "secondTurn": null,
+      "example": "Both make pictures. I use pencils for drawing and paint for painting."
+    }
+  },
+  {
+    "id": "T065",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "단서로 다른 사람의 기분 추측하기",
+    "band": "중1–3",
+    "standard": "[9영02-02]",
+    "focus": "감정 묘사",
+    "level": "A2",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T052"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대의 감정을 가능성으로 묘사함",
+      "관찰한 단서를 근거로 연결함"
+    ],
+    "idea": "표정이나 몸짓을 보고 한 가지 가능성을 말해 봐.",
+    "easy": "How might they feel? What tells you that?",
+    "words": "might • because",
+    "A": {
+      "topic": "무대",
+      "setup": "",
+      "ask": "Min's hands are shaking before the show. How might Min feel? Why?",
+      "secondTurn": null,
+      "example": "Min might be nervous. His hands are shaking."
+    },
+    "B": {
+      "topic": "친구",
+      "setup": "",
+      "ask": "Sam smiles and waves at a friend. How might Sam feel? Why?",
+      "secondTurn": null,
+      "example": "Sam seems happy because she's smiling."
+    }
+  },
+  {
+    "id": "T066",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "사건 전후 인물의 감정 변화 묘사하기",
+    "band": "중1–3",
+    "standard": "[9영02-02]",
+    "focus": "감정 묘사",
+    "level": "A2",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T065"
+    ],
+    "mode": "talk",
+    "checks": [
+      "처음 감정을 나타냄",
+      "상황이 바뀐 뒤 감정을 대비함"
+    ],
+    "idea": "일이 생기기 전과 후의 표정을 떠올려 봐.",
+    "easy": "How did they feel first? And later?",
+    "words": "at first • then",
+    "A": {
+      "topic": "분실물",
+      "setup": "",
+      "ask": "Bo was worried about a lost bag and then found it. Describe the change.",
+      "secondTurn": null,
+      "example": "Bo was worried at first but felt relieved later."
+    },
+    "B": {
+      "topic": "공연",
+      "setup": "",
+      "ask": "Lee was afraid to sing. The crowd cheered. How might Lee's feelings change?",
+      "secondTurn": null,
+      "example": "Lee was scared at first and then felt proud."
+    }
+  },
+  {
+    "id": "T067",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "지난 사건을 세 장면으로 이어 말하기",
+    "band": "중1–3",
+    "standard": "[9영02-04]",
+    "focus": "경험·계획",
+    "level": "A2",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T048",
+      "T043"
+    ],
+    "mode": "talk",
+    "checks": [
+      "지난 일을 세 단계로 구성함",
+      "시간 순서가 뒤섞이지 않게 연결함"
+    ],
+    "idea": "시작, 중간, 끝에 각각 한 장면을 골라 봐.",
+    "easy": "Tell me the start, middle and end.",
+    "words": "first • next • finally",
+    "A": {
+      "topic": "소풍",
+      "setup": "",
+      "ask": "Tell me three things you did on a real or imaginary picnic, in order.",
+      "secondTurn": null,
+      "example": "We arrived early, ate lunch and then flew kites."
+    },
+    "B": {
+      "topic": "경기",
+      "setup": "",
+      "ask": "Tell me how a game went from start to finish, in three steps.",
+      "secondTurn": null,
+      "example": "We warmed up, played hard and finally shook hands."
+    }
+  },
+  {
+    "id": "T068",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "계획과 준비 과정 설명하기",
+    "band": "중1–3",
+    "standard": "[9영02-04]",
+    "focus": "경험·계획",
+    "level": "A2",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T049",
+      "T043"
+    ],
+    "mode": "talk",
+    "checks": [
+      "앞으로의 목표를 설명함",
+      "목표에 필요한 준비 행동을 연결함"
+    ],
+    "idea": "하고 싶은 일을 위해 미리 해 둘 것을 생각해 봐.",
+    "easy": "What will you do? How will you get ready?",
+    "words": "I'll … • first",
+    "A": {
+      "topic": "나들이",
+      "setup": "",
+      "ask": "What's your plan for a hike? How will you prepare?",
+      "secondTurn": null,
+      "example": "I'll walk to the lake. I'll pack water first."
+    },
+    "B": {
+      "topic": "축제",
+      "setup": "",
+      "ask": "What will you do at the school fair? How will you prepare?",
+      "secondTurn": null,
+      "example": "I'll sell postcards. I'll make them this weekend."
+    }
+  },
+  {
+    "id": "T069",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "한 사건의 원인과 결과 설명하기",
+    "band": "중1–3",
+    "standard": "[9영02-05]",
+    "focus": "논리 관계",
+    "level": "A2",
+    "scale": "Giving information",
+    "scaleKO": "정보 제공",
+    "page": 63,
+    "prereq": [
+      "T051"
+    ],
+    "mode": "talk",
+    "checks": [
+      "원인과 결과의 방향이 맞음",
+      "두 사실이 어떻게 연결되는지 설명함"
+    ],
+    "idea": "무엇 때문에 어떤 일이 생겼는지 생각해 봐.",
+    "easy": "What happened? Why?",
+    "words": "because • so",
+    "A": {
+      "topic": "교통",
+      "setup": "",
+      "ask": "The bus was late. We missed the start. Explain the link.",
+      "secondTurn": null,
+      "example": "We missed the start because the bus was late."
+    },
+    "B": {
+      "topic": "정원",
+      "setup": "",
+      "ask": "No one watered the plant. It dried out. What caused what?",
+      "secondTurn": null,
+      "example": "It got no water, so it dried out."
+    }
+  },
+  {
+    "id": "T070",
+    "module": 7,
+    "moduleName": "사건과 감정 설명하기",
+    "title": "조건에 따라 달라지는 계획 말하기",
+    "band": "중1–3",
+    "standard": "[9영02-05]",
+    "focus": "논리 관계",
+    "level": "A2",
+    "scale": "Giving information",
+    "scaleKO": "정보 제공",
+    "page": 63,
+    "prereq": [
+      "T068",
+      "T069"
+    ],
+    "mode": "talk",
+    "checks": [
+      "서로 다른 조건 두 개를 구분함",
+      "각 조건에 맞는 결과를 짝지음"
+    ],
+    "idea": "그 일이 생길 때와 생기지 않을 때를 나눠 봐.",
+    "easy": "What will you do in each case?",
+    "words": "If … • if not …",
+    "A": {
+      "topic": "날씨",
+      "setup": "",
+      "ask": "Give a plan for sunshine and a backup for rain.",
+      "secondTurn": null,
+      "example": "If it's sunny, we'll play outside. If it rains, we'll read inside."
+    },
+    "B": {
+      "topic": "이동",
+      "setup": "",
+      "ask": "What will you do if the bus comes? What if it doesn't?",
+      "secondTurn": null,
+      "example": "If it comes, I'll ride it. If not, I'll walk."
+    }
+  },
+  {
+    "id": "T071",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "애매한 두 뜻 중 어느 쪽인지 확인하기",
+    "band": "중1–3",
+    "standard": "[9영02-10]",
+    "focus": "상황별 전략",
+    "level": "A2",
+    "scale": "Asking for clarification",
+    "scaleKO": "명료화 요청",
+    "page": 89,
+    "prereq": [
+      "T038"
+    ],
+    "mode": "talk",
+    "checks": [
+      "두 가지 해석 가능성을 드러냄",
+      "상대에게 뜻을 선택해 확인하도록 요청함"
+    ],
+    "idea": "둘 다 말이 되는 해석을 하나씩 말해 봐.",
+    "easy": "Ask me which of the two I mean.",
+    "words": "Do you mean … or …?",
+    "A": {
+      "topic": "약속",
+      "setup": "",
+      "ask": "I said “next Friday.” Ask if I mean the 5th or the 12th.",
+      "secondTurn": null,
+      "example": "Do you mean the 5th or the 12th?"
+    },
+    "B": {
+      "topic": "준비물",
+      "setup": "",
+      "ask": "I said “bring a bat.” Check which sport I mean.",
+      "secondTurn": null,
+      "example": "Do you mean a cricket bat or a baseball bat?"
+    }
+  },
+  {
+    "id": "T072",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "오해받은 말을 다른 표현으로 고치기",
+    "band": "중1–3",
+    "standard": "[9영02-10]",
+    "focus": "상황별 전략",
+    "level": "A2",
+    "scale": "Monitoring and repair",
+    "scaleKO": "점검과 수정",
+    "page": 70,
+    "prereq": [
+      "T058",
+      "T059"
+    ],
+    "mode": "talk",
+    "checks": [
+      "오해한 부분을 분명히 바로잡음",
+      "원래 뜻을 다른 표현으로 전달함"
+    ],
+    "idea": "상대가 잘못 이해한 점을 말하고 예를 들어 봐.",
+    "easy": "What did I get wrong? Tell me another way.",
+    "words": "not … • I mean …",
+    "A": {
+      "topic": "도서관",
+      "setup": "",
+      "ask": "You want to borrow a book. I think it's a gift. Clear that up.",
+      "secondTurn": null,
+      "example": "It's not a gift. I'll give it back next week."
+    },
+    "B": {
+      "topic": "초대",
+      "setup": "",
+      "ask": "You meant watch the match. I think you'll play. Explain.",
+      "secondTurn": null,
+      "example": "I'm not on the team. I'll be in the crowd."
+    }
+  },
+  {
+    "id": "T073",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "대화에 소외된 친구 초대하기",
+    "band": "중1–3",
+    "standard": "[9영02-11]",
+    "focus": "상대 배려",
+    "level": "A2",
+    "scale": "Co-operating",
+    "scaleKO": "상호 협력",
+    "page": 88,
+    "prereq": [
+      "T057"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대가 참여할 자리를 만듦",
+      "거절하거나 미룰 선택권을 줌"
+    ],
+    "idea": "말하지 않아도 괜찮다는 여지를 남겨 봐.",
+    "easy": "Ask them to join. Let them say no, too.",
+    "words": "Would you like …? • if you want",
+    "A": {
+      "topic": "토의",
+      "setup": "",
+      "ask": "Jo hasn't spoken yet. Invite Jo in without pressure.",
+      "secondTurn": null,
+      "example": "Jo, would you like to share an idea? It's okay to pass."
+    },
+    "B": {
+      "topic": "준비 모임",
+      "setup": "",
+      "ask": "Kim looks shy at our meeting. Offer a choice.",
+      "secondTurn": null,
+      "example": "Kim, you can tell us now or later if you like."
+    }
+  },
+  {
+    "id": "T074",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "상대 의견을 짚고 정중하게 반대하기",
+    "band": "중1–3",
+    "standard": "[9영02-11]",
+    "focus": "상대 배려",
+    "level": "B1",
+    "scale": "Informal discussion",
+    "scaleKO": "비공식 토의",
+    "page": 74,
+    "prereq": [
+      "T053",
+      "T057"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대의 이유를 정확히 인정함",
+      "자기 견해와 다른 이유를 정중히 밝힘"
+    ],
+    "idea": "상대가 중요하게 여긴 점을 먼저 돌려줘.",
+    "easy": "What do I think? How do you see it?",
+    "words": "I see … • but",
+    "A": {
+      "topic": "동아리",
+      "setup": "",
+      "ask": "I want a sports club because it keeps us fit. You prefer art. Respond.",
+      "secondTurn": null,
+      "example": "Sports keep us fit, but I think art helps us relax."
+    },
+    "B": {
+      "topic": "학급 규칙",
+      "setup": "",
+      "ask": "I want silent breaks for rest. You value talking. Respond.",
+      "secondTurn": null,
+      "example": "I see why you want quiet, but talking helps me relax."
+    }
+  },
+  {
+    "id": "T075",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "친구 조건에 맞춰 하나 추천하기",
+    "band": "중1–3",
+    "standard": "[9영02-06]",
+    "focus": "의견 주장",
+    "level": "A2",
+    "scale": "Informal discussion",
+    "scaleKO": "비공식 토의",
+    "page": 74,
+    "prereq": [
+      "T053"
+    ],
+    "mode": "talk",
+    "checks": [
+      "구체적인 선택을 권함",
+      "상대가 준 두 조건에 맞는 이유를 밝힘"
+    ],
+    "idea": "상대가 좋아하는 것과 어려워하는 것을 둘 다 봐.",
+    "easy": "Pick something that fits both my needs. Why does it work?",
+    "words": "Try … • because …",
+    "A": {
+      "topic": "취미",
+      "setup": "",
+      "ask": "I have ten minutes and love art. What hobby should I try? Why?",
+      "secondTurn": null,
+      "example": "Try sketching. You can draw a quick picture in ten minutes."
+    },
+    "B": {
+      "topic": "나들이",
+      "setup": "",
+      "ask": "I love animals but hate crowds. Where should I go? Why?",
+      "secondTurn": null,
+      "example": "Try a quiet bird walk. You can see birds away from crowds."
+    }
+  },
+  {
+    "id": "T076",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "문제 원인에 맞춰 해결책 설명하기",
+    "band": "중1–3",
+    "standard": "[9영02-05]",
+    "focus": "논리 관계",
+    "level": "B1",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T060",
+      "T069"
+    ],
+    "mode": "talk",
+    "checks": [
+      "원인과 맞는 조치를 제안함",
+      "조치가 문제를 줄이는 과정을 말함"
+    ],
+    "idea": "같은 문제가 다시 생기지 않으려면 무엇을 바꿀까?",
+    "easy": "How could we fix this? Why would that help?",
+    "words": "We could … • so …",
+    "A": {
+      "topic": "모둠",
+      "setup": "",
+      "ask": "We keep missing practice because times change. Suggest a fix and explain.",
+      "secondTurn": null,
+      "example": "Post each change on one board so everyone sees the latest time."
+    },
+    "B": {
+      "topic": "연습",
+      "setup": "",
+      "ask": "We lose supplies because boxes look alike. Explain a solution.",
+      "secondTurn": null,
+      "example": "Label the boxes so we can find each item."
+    }
+  },
+  {
+    "id": "T077",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "차례를 구해 관련 정보 덧붙이기",
+    "band": "중1–3",
+    "standard": "[9영02-10]",
+    "focus": "상황별 전략",
+    "level": "A2",
+    "scale": "Turntaking",
+    "scaleKO": "순서 주고받기",
+    "page": 88,
+    "prereq": [
+      "T039"
+    ],
+    "mode": "talk",
+    "checks": [
+      "끼어들기 전에 발언 신호를 보냄",
+      "현재 화제에 맞는 새 정보를 보탬"
+    ],
+    "idea": "내가 말해도 될지 묻고 아직 안 나온 정보를 더해 봐.",
+    "easy": "Ask to speak. Add one idea.",
+    "words": "Can I add …?",
+    "A": {
+      "topic": "회의",
+      "setup": "",
+      "ask": "We're discussing the fair. Join politely and add a useful detail.",
+      "secondTurn": null,
+      "example": "Can I add something? The hall is free on Friday."
+    },
+    "B": {
+      "topic": "토의",
+      "setup": "",
+      "ask": "We're talking about lunch. Join in with one useful point.",
+      "secondTurn": null,
+      "example": "May I jump in? The cafe closes at two."
+    }
+  },
+  {
+    "id": "T078",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "서로 다른 요구를 조정해 절충하기",
+    "band": "중1–3",
+    "standard": "[9영02-11]",
+    "focus": "상대 배려",
+    "level": "B1",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T060",
+      "T074"
+    ],
+    "mode": "talk",
+    "checks": [
+      "양쪽 요구를 모두 살린 대안을 제시함",
+      "각자의 필요가 어떻게 충족되는지 설명함"
+    ],
+    "idea": "각자 꼭 하고 싶은 부분을 하나씩 남겨 봐.",
+    "easy": "What can we do so both of us get what we need?",
+    "words": "You can … • I can …",
+    "A": {
+      "topic": "공간",
+      "setup": "",
+      "ask": "I want music. You need quiet in the same room. Find a compromise.",
+      "secondTurn": null,
+      "example": "Could you use headphones? You can listen while I study."
+    },
+    "B": {
+      "topic": "활동",
+      "setup": "",
+      "ask": "I want to paint. You want to write. Find one shared project.",
+      "secondTurn": null,
+      "example": "Let's make a comic. You paint the pictures and I'll write the story."
+    }
+  },
+  {
+    "id": "T079",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "예상과 달라진 경험 설명하기",
+    "band": "중1–3",
+    "standard": "[9영02-04]",
+    "focus": "경험·계획",
+    "level": "B1",
+    "scale": "Describing experience",
+    "scaleKO": "경험 묘사",
+    "page": 62,
+    "prereq": [
+      "T067",
+      "T069"
+    ],
+    "mode": "talk",
+    "checks": [
+      "계획과 실제로 한 일을 대비함",
+      "계획을 바꾼 이유를 밝힘"
+    ],
+    "idea": "원래 하려던 일과 결국 한 일을 이어 봐.",
+    "easy": "What was the plan? Why did it change? What did you do?",
+    "words": "planned • but • so",
+    "A": {
+      "topic": "소풍",
+      "setup": "",
+      "ask": "Describe a time a picnic went differently than planned. Why?",
+      "secondTurn": null,
+      "example": "We planned to eat outside, but it rained, so we ate in the hall."
+    },
+    "B": {
+      "topic": "발표",
+      "setup": "",
+      "ask": "How did a presentation change unexpectedly? Why?",
+      "secondTurn": null,
+      "example": "I planned to show slides. The screen broke, so I drew pictures."
+    }
+  },
+  {
+    "id": "T080",
+    "module": 8,
+    "moduleName": "다른 생각 조율하기",
+    "title": "어린 청자에게 어려운 개념 설명하기",
+    "band": "중1–3",
+    "standard": "[9영02-10]",
+    "focus": "상황별 전략",
+    "level": "B1",
+    "scale": "Compensating",
+    "scaleKO": "우회 표현",
+    "page": 69,
+    "prereq": [
+      "T058",
+      "T072"
+    ],
+    "mode": "talk",
+    "checks": [
+      "쉬운 말로 핵심 뜻을 풀어 줌",
+      "어린이가 떠올릴 구체적 예를 듦"
+    ],
+    "idea": "어려운 낱말을 빼고 교실에서 볼 만한 예를 골라 봐.",
+    "easy": "Use easy words. Give one example.",
+    "words": "It means … • for example",
+    "A": {
+      "topic": "환경",
+      "setup": "",
+      "ask": "Explain recycling to a younger child. Give an example.",
+      "secondTurn": null,
+      "example": "We make old things into new things. Old paper can become a box."
+    },
+    "B": {
+      "topic": "학교생활",
+      "setup": "",
+      "ask": "Explain teamwork to a younger child with an example.",
+      "secondTurn": null,
+      "example": "We do a job together. You draw and I color the picture."
+    }
+  },
+  {
+    "id": "T081",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "안내에서 필요한 정보만 전하기",
+    "band": "중1–3",
+    "standard": "[9영02-07]",
+    "focus": "요약",
+    "level": "A2",
+    "scale": "Relaying specific information",
+    "scaleKO": "특정 정보 전달",
+    "page": 93,
+    "prereq": [
+      "T063"
+    ],
+    "mode": "talk",
+    "checks": [
+      "안내에 나온 시각과 장소를 정확히 전함",
+      "청자에게 불필요한 세부 내용을 덜어 냄"
+    ],
+    "idea": "친구가 찾아가려면 언제 어디로 가야 할까?",
+    "easy": "Just tell me when and where.",
+    "words": "at • in",
+    "A": {
+      "topic": "방송",
+      "setup": "Read aloud.",
+      "ask": "Art club meets Friday at four in Room 2. Tell Jo only when and where.",
+      "secondTurn": null,
+      "example": "Friday at four in Room 2."
+    },
+    "B": {
+      "topic": "행사",
+      "setup": "Read aloud.",
+      "ask": "The concert is free. It starts at noon in the hall. Tell Mia when and where.",
+      "secondTurn": null,
+      "example": "At noon in the hall."
+    }
+  },
+  {
+    "id": "T082",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "짧은 이야기의 문제와 해결 요약하기",
+    "band": "중1–3",
+    "standard": "[9영02-07]",
+    "focus": "요약",
+    "level": "A2",
+    "scale": "Processing text",
+    "scaleKO": "텍스트 재구성",
+    "page": 98,
+    "prereq": [
+      "T069"
+    ],
+    "mode": "talk",
+    "checks": [
+      "핵심 문제를 말함",
+      "해결을 포함하고 주변 정보를 생략함"
+    ],
+    "idea": "주인공이 무엇 때문에 곤란했고 어떻게 해결됐을까?",
+    "easy": "What was wrong? How did it end?",
+    "words": "but • so",
+    "A": {
+      "topic": "학교",
+      "setup": "",
+      "ask": "Pip lost his key. It was cold. A friend found it. Sum up the problem and solution.",
+      "secondTurn": null,
+      "example": "Pip lost a key and a friend found it."
+    },
+    "B": {
+      "topic": "여행",
+      "setup": "",
+      "ask": "May missed the train. It was sunny. She took a bus. Summarize.",
+      "secondTurn": null,
+      "example": "May missed the train, so she took a bus."
+    }
+  },
+  {
+    "id": "T083",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "세 사건을 한 문장으로 압축하기",
+    "band": "중1–3",
+    "standard": "[9영02-07]",
+    "focus": "요약",
+    "level": "B1",
+    "scale": "Processing text",
+    "scaleKO": "텍스트 재구성",
+    "page": 98,
+    "prereq": [
+      "T067",
+      "T082"
+    ],
+    "mode": "talk",
+    "checks": [
+      "세 사건의 핵심과 순서를 보존함",
+      "중복을 줄여 한 문장으로 연결함"
+    ],
+    "idea": "계속 나오는 주어를 한 번만 써 봐.",
+    "easy": "Tell all three parts in one sentence.",
+    "words": "and • then",
+    "A": {
+      "topic": "텃밭",
+      "setup": "",
+      "ask": "We planted seeds. We watered them daily. Flowers bloomed. Sum it up in one sentence.",
+      "secondTurn": null,
+      "example": "We planted and watered seeds until they bloomed."
+    },
+    "B": {
+      "topic": "공연",
+      "setup": "",
+      "ask": "We wrote a play. We practiced it. We performed it. Give me one sentence.",
+      "secondTurn": null,
+      "example": "We wrote, practiced and performed a play."
+    }
+  },
+  {
+    "id": "T084",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "두 화자의 다른 입장 요약하기",
+    "band": "중1–3",
+    "standard": "[9영02-07]",
+    "focus": "요약",
+    "level": "B1",
+    "scale": "Processing text",
+    "scaleKO": "텍스트 재구성",
+    "page": 98,
+    "prereq": [
+      "T074"
+    ],
+    "mode": "talk",
+    "checks": [
+      "화자별 의견을 뒤바꾸지 않음",
+      "두 이유를 자기 의견과 구분해 전달함"
+    ],
+    "idea": "누가 어떤 이유로 무엇을 원하는지 짝지어 봐.",
+    "easy": "Who wants what? Why?",
+    "words": "wants • while • because",
+    "A": {
+      "topic": "급식",
+      "setup": "",
+      "ask": "Ari wants salad for freshness. Ben wants soup for warmth. Report both views.",
+      "secondTurn": null,
+      "example": "Ari likes fresh salad, while Ben prefers warm soup."
+    },
+    "B": {
+      "topic": "수업",
+      "setup": "",
+      "ask": "Min likes pairs for support. Jo works alone for focus. Sum up both views.",
+      "secondTurn": null,
+      "example": "Min wants a partner for help. Jo prefers working alone to focus."
+    }
+  },
+  {
+    "id": "T085",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "표의 숫자를 비교해 말하기",
+    "band": "중1–3",
+    "standard": "[9영02-03]",
+    "focus": "사실 정보",
+    "level": "A2",
+    "scale": "Explaining data",
+    "scaleKO": "자료 설명",
+    "page": 96,
+    "prereq": [
+      "T064"
+    ],
+    "mode": "talk",
+    "checks": [
+      "더 큰 집단을 맞게 지목함",
+      "차이를 수와 단위로 설명함"
+    ],
+    "idea": "두 수 중 큰 것에서 작은 것을 빼 봐.",
+    "easy": "Which has more? How many more?",
+    "words": "more … than …",
+    "A": {
+      "topic": "동아리",
+      "setup": "Show poll. Art 12, music 8.",
+      "ask": "Which got more votes and by how many?",
+      "secondTurn": null,
+      "example": "Art got four more votes than music."
+    },
+    "B": {
+      "topic": "교통",
+      "setup": "Show tally. Bus 9, walk 15.",
+      "ask": "Which group is bigger? By how much?",
+      "secondTurn": null,
+      "example": "Six more students walk than take the bus."
+    }
+  },
+  {
+    "id": "T086",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "두 시점의 변화 방향과 폭 설명하기",
+    "band": "중1–3",
+    "standard": "[9영02-05]",
+    "focus": "논리 관계",
+    "level": "B1",
+    "scale": "Explaining data",
+    "scaleKO": "자료 설명",
+    "page": 96,
+    "prereq": [
+      "T085"
+    ],
+    "mode": "talk",
+    "checks": [
+      "시간 순서에 맞춰 증가나 감소를 말함",
+      "변화량을 정확히 표현함"
+    ],
+    "idea": "처음과 나중 중 어느 쪽이 더 클까?",
+    "easy": "Did it go up or down? By how much?",
+    "words": "rose • fell • by",
+    "A": {
+      "topic": "독서",
+      "setup": "Show log. May 5 books, June 8.",
+      "ask": "What changed over time?",
+      "secondTurn": null,
+      "example": "We read three more books in June than in May."
+    },
+    "B": {
+      "topic": "참여",
+      "setup": "Show chart. Week 1 had 16 players, week 2 had 11.",
+      "ask": "Describe the change.",
+      "secondTurn": null,
+      "example": "The number of players fell by five in week two."
+    }
+  },
+  {
+    "id": "T087",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "자료의 출처를 밝혀 정보 전달하기",
+    "band": "중1–3",
+    "standard": "[9영02-09]",
+    "focus": "매체·정보 윤리",
+    "level": "A2",
+    "scale": "Relaying specific information",
+    "scaleKO": "특정 정보 전달",
+    "page": 93,
+    "prereq": [
+      "T081"
+    ],
+    "mode": "talk",
+    "checks": [
+      "어떤 자료를 봤는지 말함",
+      "출처에 실제로 있는 정보를 정확히 옮김"
+    ],
+    "idea": "내가 어디서 이 사실을 확인했는지 먼저 말해 봐.",
+    "easy": "Where did you see it? What did it say?",
+    "words": "The … says …",
+    "A": {
+      "topic": "포스터",
+      "setup": "Show school poster. Fair on Friday.",
+      "ask": "Share the date and name your source.",
+      "secondTurn": null,
+      "example": "The school poster says the fair is on Friday."
+    },
+    "B": {
+      "topic": "안내판",
+      "setup": "Show library sign. Closed Mondays.",
+      "ask": "Pass on the news with its source.",
+      "secondTurn": null,
+      "example": "According to the library sign, it's closed on Mondays."
+    }
+  },
+  {
+    "id": "T088",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "출처가 준 사실과 내 추측 구분하기",
+    "band": "중1–3",
+    "standard": "[9영02-09]",
+    "focus": "매체·정보 윤리",
+    "level": "B1",
+    "scale": "Giving information",
+    "scaleKO": "정보 제공",
+    "page": 63,
+    "prereq": [
+      "T087"
+    ],
+    "mode": "talk",
+    "checks": [
+      "출처에 있는 사실을 명시함",
+      "자료에 없는 내용은 추측이라고 표시함"
+    ],
+    "idea": "쓰여 있는 정보와 내가 상상한 부분을 나눠 봐.",
+    "easy": "What does it say? What is your guess?",
+    "words": "says • maybe",
+    "A": {
+      "topic": "게시판",
+      "setup": "Show notice. Match canceled.",
+      "ask": "Mention the notice and a possible reason it doesn't give.",
+      "secondTurn": null,
+      "example": "The notice says the match is off. Maybe it rained."
+    },
+    "B": {
+      "topic": "일정표",
+      "setup": "Show agenda. Library closed today.",
+      "ask": "Report it and offer a guess about why.",
+      "secondTurn": null,
+      "example": "The agenda says it's closed. It might be for repairs."
+    }
+  },
+  {
+    "id": "T089",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "공개할 때 불필요한 개인 정보 빼기",
+    "band": "중1–3",
+    "standard": "[9영02-09]",
+    "focus": "매체·정보 윤리",
+    "level": "B1",
+    "scale": "Relaying specific information",
+    "scaleKO": "특정 정보 전달",
+    "page": 93,
+    "prereq": [
+      "T087"
+    ],
+    "mode": "talk",
+    "checks": [
+      "공개해도 되는 소식을 출처와 함께 전달함",
+      "이름과 연락처 등 불필요한 정보를 생략함"
+    ],
+    "idea": "모두에게 꼭 필요한 내용만 골라 봐.",
+    "easy": "Tell everyone the news. Leave out names and private details.",
+    "words": "The … says …",
+    "A": {
+      "topic": "분실물",
+      "setup": "Show mock card. Lee, private number XX, found a hat.",
+      "ask": "Make a public announcement without personal details.",
+      "secondTurn": null,
+      "example": "The card says a hat was found."
+    },
+    "B": {
+      "topic": "모임",
+      "setup": "Show mock note. Jay, home address XX, club moved to Hall B.",
+      "ask": "Share only the public update.",
+      "secondTurn": null,
+      "example": "The note says the club moved to Hall B."
+    }
+  },
+  {
+    "id": "T090",
+    "module": 9,
+    "moduleName": "정보 읽고 전하기",
+    "title": "짧은 글의 주장과 근거 요약하기",
+    "band": "중1–3",
+    "standard": "[9영02-07]",
+    "focus": "요약",
+    "level": "B1",
+    "scale": "Processing text",
+    "scaleKO": "텍스트 재구성",
+    "page": 98,
+    "prereq": [
+      "T082",
+      "T084"
+    ],
+    "mode": "talk",
+    "checks": [
+      "글쓴이의 요구를 바르게 전달함",
+      "관계없는 세부 내용 없이 핵심 근거를 연결함"
+    ],
+    "idea": "글쓴이가 바꾸고 싶은 것과 그 이유만 남겨 봐.",
+    "easy": "What does the writer want? Why?",
+    "words": "wants • because",
+    "A": {
+      "topic": "통학",
+      "setup": "",
+      "ask": "A writer says we need bike racks because bikes block the gate. A bell rang. Summarize the argument.",
+      "secondTurn": null,
+      "example": "The writer wants bike racks to keep the gate clear."
+    },
+    "B": {
+      "topic": "도서관",
+      "setup": "",
+      "ask": "An article asks for longer library hours because clubs end late. It mentions blue chairs. Sum up its point.",
+      "secondTurn": null,
+      "example": "It calls for later hours so club members can visit."
+    }
+  },
+  {
+    "id": "T091",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "한 주장에 서로 다른 이유 두 개 대기",
+    "band": "중1–3",
+    "standard": "[9영02-06]",
+    "focus": "의견 주장",
+    "level": "B1",
+    "scale": "Putting a case",
+    "scaleKO": "논거 제시",
+    "page": 64,
+    "prereq": [
+      "T053",
+      "T069"
+    ],
+    "mode": "talk",
+    "checks": [
+      "찬반이나 선호를 명확히 밝힘",
+      "서로 중복되지 않는 관련 근거 두 가지를 댐"
+    ],
+    "idea": "나에게 좋은 점과 다른 사람에게 좋은 점을 나눠 봐.",
+    "easy": "What do you think? Give two reasons.",
+    "words": "one reason • also",
+    "A": {
+      "topic": "학교생활",
+      "setup": "",
+      "ask": "Should we have longer breaks? Give two different reasons.",
+      "secondTurn": null,
+      "example": "Yes. We could rest our eyes and make new friends."
+    },
+    "B": {
+      "topic": "취미",
+      "setup": "",
+      "ask": "Should we start a cooking club? Give two reasons.",
+      "secondTurn": null,
+      "example": "Yes. We'd learn a useful skill and share food with others."
+    }
+  },
+  {
+    "id": "T092",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "수치 자료로 제안 뒷받침하기",
+    "band": "중1–3",
+    "standard": "[9영02-06]",
+    "focus": "의견 주장",
+    "level": "B1",
+    "scale": "Putting a case",
+    "scaleKO": "논거 제시",
+    "page": 64,
+    "prereq": [
+      "T075",
+      "T085"
+    ],
+    "mode": "talk",
+    "checks": [
+      "실제 숫자나 비율을 정확히 인용함",
+      "그 수치가 제안과 어떻게 이어지는지 말함"
+    ],
+    "idea": "숫자가 네 선택을 왜 지지하는지 설명해 봐.",
+    "easy": "What do you choose? Which numbers help you decide?",
+    "words": "I suggest … • compared with",
+    "A": {
+      "topic": "도서 구입",
+      "setup": "Show requests. Comics 18, poems 6.",
+      "ask": "What should we buy first? Use the data.",
+      "secondTurn": null,
+      "example": "I'd buy comics first because 18 students asked for them, compared with six for poems."
+    },
+    "B": {
+      "topic": "운동장",
+      "setup": "Show votes. Swings 7, slide 14.",
+      "ask": "Recommend one using the poll.",
+      "secondTurn": null,
+      "example": "I'd choose a slide. It got twice as many votes as swings."
+    }
+  },
+  {
+    "id": "T093",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "반대 근거를 고려해 내 입장 지키기",
+    "band": "중1–3",
+    "standard": "[9영02-06]",
+    "focus": "의견 주장",
+    "level": "B1",
+    "scale": "Informal discussion",
+    "scaleKO": "비공식 토의",
+    "page": 74,
+    "prereq": [
+      "T074",
+      "T091"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대의 구체적 우려를 다룸",
+      "우려에 대응하면서 원래 주장을 설명함"
+    ],
+    "idea": "그 걱정을 줄이면서 네 의견을 살릴 방법이 있을까?",
+    "easy": "What worries me? Can your idea still work?",
+    "words": "I understand … • but",
+    "A": {
+      "topic": "규칙",
+      "setup": "",
+      "ask": "You favor group work. I say it's noisy. Respond to my concern.",
+      "secondTurn": null,
+      "example": "It can be noisy, but small groups can talk quietly and help each other."
+    },
+    "B": {
+      "topic": "행사",
+      "setup": "",
+      "ask": "You want a fair. I worry about cost. Reply.",
+      "secondTurn": null,
+      "example": "Cost matters, but we can use old materials and still enjoy a fair."
+    }
+  },
+  {
+    "id": "T094",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "특정 조건에서 의견 수정하기",
+    "band": "중1–3",
+    "standard": "[9영02-06]",
+    "focus": "의견 주장",
+    "level": "B1",
+    "scale": "Putting a case",
+    "scaleKO": "논거 제시",
+    "page": 64,
+    "prereq": [
+      "T070",
+      "T091"
+    ],
+    "mode": "talk",
+    "checks": [
+      "새 조건을 반영해 기존 결정을 바꿈",
+      "새 선택이 조건에 맞는 이유를 설명함"
+    ],
+    "idea": "전과 달라진 정보가 네 결정에 어떤 영향을 줄까?",
+    "easy": "What changed? What do you choose now? Why?",
+    "words": "now • instead • because",
+    "A": {
+      "topic": "체육",
+      "setup": "",
+      "ask": "You chose an outdoor game. The field is wet. Revise your choice and explain.",
+      "secondTurn": null,
+      "example": "I'd move indoors because we might slip on wet grass."
+    },
+    "B": {
+      "topic": "현장 학습",
+      "setup": "",
+      "ask": "You chose a bus, but the road is closed. Update your plan and explain.",
+      "secondTurn": null,
+      "example": "I'd take the train because it avoids the closed road."
+    }
+  },
+  {
+    "id": "T095",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "의견의 공통점 찾고 협의 이어 가기",
+    "band": "중1–3",
+    "standard": "[9영02-11]",
+    "focus": "상대 배려",
+    "level": "B1",
+    "scale": "Co-operating",
+    "scaleKO": "상호 협력",
+    "page": 88,
+    "prereq": [
+      "T073",
+      "T084"
+    ],
+    "mode": "talk",
+    "checks": [
+      "양측이 공유하는 목표를 정확히 짚음",
+      "합의를 진전시킬 질문을 던짐"
+    ],
+    "idea": "방법이 달라도 둘 다 원하는 결과가 있을까?",
+    "easy": "What do both want? Ask what we could do.",
+    "words": "both • which",
+    "A": {
+      "topic": "공간",
+      "setup": "",
+      "ask": "Jo wants a garden. Min wants more trees. Find common ground and ask a next question.",
+      "secondTurn": null,
+      "example": "You both want more green space. Where could we plant something?"
+    },
+    "B": {
+      "topic": "모둠",
+      "setup": "",
+      "ask": "Ari wants shorter meetings. Bo wants fewer meetings. Connect the ideas and ask what comes next.",
+      "secondTurn": null,
+      "example": "You both want to save time. Which change should we try first?"
+    }
+  },
+  {
+    "id": "T096",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "합의한 역할과 기한 재확인하기",
+    "band": "중1–3",
+    "standard": "[9영02-10]",
+    "focus": "상황별 전략",
+    "level": "B1",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T060",
+      "T095"
+    ],
+    "mode": "talk",
+    "checks": [
+      "나와 상대의 역할 및 기한을 맞게 되짚음",
+      "합의가 맞는지 확인함"
+    ],
+    "idea": "말하는 사람이 바뀌면 나와 너의 역할도 바뀌어.",
+    "easy": "Who does what? By when? Check with me.",
+    "words": "I'll • you'll • by • right?",
+    "A": {
+      "topic": "축제",
+      "setup": "",
+      "ask": "I design the poster. You print it. Both by Friday. Check our agreement.",
+      "secondTurn": null,
+      "example": "You'll design and I'll print by Friday, right?"
+    },
+    "B": {
+      "topic": "발표",
+      "setup": "",
+      "ask": "You write the quiz. I test it. Finish by noon. Confirm the plan.",
+      "secondTurn": null,
+      "example": "I'll write it and you'll test it by noon. Is that right?"
+    }
+  },
+  {
+    "id": "T097",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "경험과 다음 계획을 연결해 짧게 발표하기",
+    "band": "중1–3",
+    "standard": "[9영02-04]",
+    "focus": "경험·계획",
+    "level": "B1",
+    "scale": "Addressing audiences",
+    "scaleKO": "청중 앞 발표",
+    "page": 65,
+    "prereq": [
+      "T068",
+      "T079"
+    ],
+    "mode": "talk",
+    "checks": [
+      "청자에게 지난 문제를 분명히 전달함",
+      "문제와 연결된 다음 계획을 제시함"
+    ],
+    "idea": "지난번의 어떤 점이 다음 계획을 바꿨을까?",
+    "easy": "What went wrong? What will you do next time?",
+    "words": "last time • next time",
+    "A": {
+      "topic": "공연",
+      "setup": "",
+      "ask": "Tell the class about a rehearsal problem and your plan for next time.",
+      "secondTurn": null,
+      "example": "We forgot our lines. Next time we'll practice in pairs to remember them."
+    },
+    "B": {
+      "topic": "경기",
+      "setup": "",
+      "ask": "Brief the team on a problem in the last match and a plan to improve.",
+      "secondTurn": null,
+      "example": "We ran out of energy. We'll take turns resting next time."
+    }
+  },
+  {
+    "id": "T098",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "예상 밖의 답변을 따라 대화 방향 바꾸기",
+    "band": "중1–3",
+    "standard": "[9영02-10]",
+    "focus": "상황별 전략",
+    "level": "B1",
+    "scale": "Turntaking",
+    "scaleKO": "순서 주고받기",
+    "page": 88,
+    "prereq": [
+      "T039",
+      "T077"
+    ],
+    "mode": "talk",
+    "checks": [
+      "첫 질문으로 상대의 의도를 알아봄",
+      "거절이나 화제 변경을 존중해 후속 질문을 바꿈"
+    ],
+    "idea": "상대의 마지막 말에서 새로 관심을 보인 내용을 찾아 봐.",
+    "easy": "Ask me first. Then ask about my new idea.",
+    "words": "What …? • What about …?",
+    "A": {
+      "topic": "여행",
+      "setup": "",
+      "ask": "Ask where I want to travel.  Follow my lead.",
+      "secondTurn": "I'd rather stay home.",
+      "example": "Where would you go? / What would you like to do at home?"
+    },
+    "B": {
+      "topic": "행사",
+      "setup": "",
+      "ask": "Ask what to sing.  Continue with my idea.",
+      "secondTurn": "I prefer drawing.",
+      "example": "What shall we sing? / What would you like to draw?"
+    }
+  },
+  {
+    "id": "T099",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "누구나 참여 가능한 방안 함께 정하기",
+    "band": "중1–3",
+    "standard": "[9영02-11]",
+    "focus": "상대 배려",
+    "level": "B1",
+    "scale": "Goal-oriented co-operation",
+    "scaleKO": "목표 지향 협력",
+    "page": 76,
+    "prereq": [
+      "T078",
+      "T096"
+    ],
+    "mode": "talk",
+    "checks": [
+      "상대가 말한 제약을 실제로 해결하는 방안을 제안함",
+      "상대에게 선택과 확인 기회를 돌려줌"
+    ],
+    "idea": "상대가 어렵다고 말한 조건이 정말 없어지는지 확인해 봐.",
+    "easy": "What could work for me? Ask if that's okay.",
+    "words": "We could … • Would that …?",
+    "A": {
+      "topic": "모임",
+      "setup": "",
+      "ask": "I use a wheelchair. Our usual room has only stairs. Offer a plan and check with me.",
+      "secondTurn": null,
+      "example": "We could use the ground-floor room with a ramp. Would that work for you?"
+    },
+    "B": {
+      "topic": "수업",
+      "setup": "",
+      "ask": "I find loud rooms difficult. We planned a noisy party. Offer a choice and ask.",
+      "secondTurn": null,
+      "example": "We could meet in the quiet garden instead. Would that suit you?"
+    }
+  },
+  {
+    "id": "T100",
+    "module": 10,
+    "moduleName": "근거를 들어 함께 결정하기",
+    "title": "새 정보가 나와도 공동 결정 이끌기",
+    "band": "중1–3",
+    "standard": "[9영02-06]",
+    "focus": "의견 주장",
+    "level": "B1",
+    "scale": "Informal discussion",
+    "scaleKO": "비공식 토의",
+    "page": 74,
+    "prereq": [
+      "T093",
+      "T095"
+    ],
+    "mode": "talk",
+    "checks": [
+      "첫 제안과 이유를 말함",
+      "새 제약을 반영해 제안을 수정하고 동의를 구함"
+    ],
+    "idea": "목적은 살리고 상대가 지적한 조건만 바꿔 봐.",
+    "easy": "Give a plan and a reason. Listen. Change the plan and check.",
+    "words": "Let's … • because • instead • okay?",
+    "A": {
+      "topic": "학급 활동",
+      "setup": "",
+      "ask": "Suggest a class event and say why.  Adapt and check.",
+      "secondTurn": "We have no budget.",
+      "example": "Let's paint to relax. / Let's use scrap paper and our own pencils. Is that okay?"
+    },
+    "B": {
+      "topic": "전시",
+      "setup": "",
+      "ask": "Suggest a display and say why.  Adapt and check.",
+      "secondTurn": "We have no wall space.",
+      "example": "Let's show our art to share ideas. / We can put it in a book. Does that work?"
+    }
+  }
+]

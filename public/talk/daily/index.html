@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Talk TOPLY · AI BETA | 하루 한 질문</title>
+<link rel="icon" href="../lib/mark.svg">
+<link rel="stylesheet" href="../path/style.css">
+<link rel="stylesheet" href="daily.css?v=beta1">
+<script defer src="../path/friend.js"></script>
+<script defer src="../path/listen.js"></script>
+<script defer src="daily.js?v=beta2"></script>
+</head>
+<body>
+<header><a href="/"><strong>Talk <em>TOPLY</em></strong> <span class="badge">AI BETA</span></a><a href="../path/">내 말하기 연습 ↗</a><button id="logout" hidden>로그아웃</button></header>
+<main>
+<div class="info"><span>하루 한 질문 · 예시 5개</span><b id="connection">첫 답변 체험 · AI 채점 꺼짐</b></div>
+<section id="studio">
+  <div class="room" aria-hidden="true"><div class="window"><i></i></div><div class="leaf"><i></i></div><div class="frame"></div><div class="shelf"><i></i><i></i><i></i><i></i><b></b></div><div class="shine">✦</div></div>
+  
+<div class="stageTop"><div class="friends"><button id="Mia" aria-pressed="true">Mia</button><button id="Noah" aria-pressed="false">Noah</button></div>
+<button id="stop" hidden>종료 ✕</button></div>
+<div id="friend"></div>
+<div id="card">
+<section id="setup">
+<small>하루 한 질문</small>
+<h1>Talk TOPLY <span class="badge">AI BETA</span></h1>
+<form id="select">
+<label>학년군<select id="band"><option value="P34">초3–4</option></select></label>
+<label>레벨<select id="level"><option value="E">E · 선택</option></select></label>
+<label>학습일<select id="day"></select></label>
+<button class="primary" id="begin" disabled>대화 시작 →</button></form>
+<p id="goal" role="status" hidden></p>
+</section>
+<section id="lesson" hidden>
+<div class="meta"><strong id="theme"></strong><progress id="progressBar" value="0"></progress><span id="count"></span></div>
+<div aria-live="polite" lang="en"><p id="reaction"></p><h1 id="ask"></h1></div>
+<div id="extras"><button id="repeat">▷ 다시 듣기</button></div>
+</section></div></section>
+<div id="hintSpace" hidden><aside id="guidance" aria-live="polite" aria-atomic="true"></aside></div>
+<section id="report" hidden>
+ <div class="outcome"><strong id="verdict"></strong><span id="attempt"></span></div>
+ <h2 id="headline" aria-live="polite"></h2><p id="reason"></p>
+ <p id="target"></p><p id="ratio"></p><p id="delta"></p>
+ <div id="reviewLines"></div>
+ <div id="routes"><button id="recheck" hidden>결과 다시 확인</button><button id="retake" hidden></button><button id="again">다른 질문</button></div>
+ <p class="fine">이번 대화만 돌아보는 연습 결과예요. 공식 성적이나 진급에는 반영되지 않아요.</p>
+</section>
+<form id="compose" hidden>
+<button id="record" type="button">말하기</button>
+<textarea rows="2" maxlength="240" id="answer" placeholder="자유롭게 답해 보세요" aria-label="답변 입력 및 수정" autocomplete="off"></textarea>
+<button id="send">답변 확인</button></form>
+<button id="cancelRecording" type="button" hidden>녹음 취소</button>
+<div id="note" role="status"></div>
+<button id="retry" hidden>다시 시도</button>
+<p class="privacy">실명이나 연락처는 말하지 마세요. 답변은 브라우저에서만 처리해요.</p>
+</main>
+</body></html>

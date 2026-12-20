@@ -1,0 +1,102 @@
+[
+  {
+    "id": "W1-D1-P34-E",
+    "band": "초3–4",
+    "level": "E",
+    "day": 1,
+    "theme": "미술 시간",
+    "goal": "그림에 쓸 색 고르기",
+    "starter": "Which color should we use for the sky?",
+    "hint_words": [
+      "blue",
+      "pink",
+      "purple"
+    ],
+    "optional_examples": [
+      "Light blue, please.",
+      "I want a pink sky.",
+      "How about purple?"
+    ],
+    "student_turns": 2
+  },
+  {
+    "id": "W1-D2-P34-E",
+    "band": "초3–4",
+    "level": "E",
+    "day": 2,
+    "theme": "학교 정원",
+    "goal": "키우고 싶은 식물 말하기",
+    "starter": "What would you like to grow in our garden?",
+    "hint_words": [
+      "beans",
+      "roses",
+      "tomatoes"
+    ],
+    "optional_examples": [
+      "Green beans!",
+      "I like roses.",
+      "We could grow tomatoes."
+    ],
+    "student_turns": 2
+  },
+  {
+    "id": "W1-D3-P34-E",
+    "band": "초3–4",
+    "level": "E",
+    "day": 3,
+    "theme": "방과 후",
+    "goal": "함께할 놀이 정하기",
+    "starter": "What game should we play after class?",
+    "hint_words": [
+      "chess",
+      "cards",
+      "tag"
+    ],
+    "optional_examples": [
+      "How about chess?",
+      "Let’s play cards.",
+      "I want to play tag."
+    ],
+    "student_turns": 2
+  },
+  {
+    "id": "W1-D4-P34-E",
+    "band": "초3–4",
+    "level": "E",
+    "day": 4,
+    "theme": "독서 시간",
+    "goal": "읽고 싶은 책 고르기",
+    "starter": "What shall we read together?",
+    "hint_words": [
+      "comic",
+      "mystery",
+      "space"
+    ],
+    "optional_examples": [
+      "A comic book.",
+      "I love mysteries.",
+      "Something about space!"
+    ],
+    "student_turns": 2
+  },
+  {
+    "id": "W1-D5-P34-E",
+    "band": "초3–4",
+    "level": "E",
+    "day": 5,
+    "theme": "소풍 준비",
+    "goal": "나눠 먹을 간식 정하기",
+    "starter": "What snack should we pack for our picnic?",
+    "hint_words": [
+      "berries",
+      "bread",
+      "carrots"
+    ],
+    "optional_examples": [
+      "Let’s bring berries.",
+      "How about some bread?",
+      "I like carrots."
+    ],
+    "student_turns": 2
+  }
+]
