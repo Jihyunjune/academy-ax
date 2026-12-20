@@ -286,6 +286,12 @@ $('answer').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.pre
 $('cancelRecording').onclick=()=>{mic.cancel();note('녹음을 취소했어요.')}
 $('record').onclick=()=>{silence();hideGuide();note('');retry=null;$('retry').hidden=true;if(mic.state==='recording')mic.stop();else mic.start()}
 $('repeat').onclick=()=>{voice.unlock();if(clip){silence();voice.play(clip.line,friend,null,clip.mp3)}else play(active)}
+$('talkHome').onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+ e.preventDefault()
+ if(active||busy||retry)reset()
+ window.scrollTo(0,0)
+}
 $('stop').onclick=$('again').onclick=()=>reset()
 $('retake').onclick=()=>{if(!busy&&active?.action==='finish')submit('open',{request:uuid(),card:active.card,friend})}
 $('recheck').onclick=()=>{if(!busy&&active?.action==='finish')feedback(active)}

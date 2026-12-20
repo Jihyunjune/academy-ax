@@ -1,4 +1,4 @@
-header,main{max-width:1120px}header a:nth-child(2){margin-left:auto;color:#605685;font-size:14px}header button{padding:6px;font-size:13px}
+header,main{max-width:1120px}.academyHome{margin-left:auto;color:#605685;font-size:14px}header button{padding:6px;font-size:13px}
 #connection,small,.meta{color:#6346ba;font-weight:750}small{letter-spacing:.12em;font-size:12px}
 #card{padding:20px 26px 16px}#friend{height:clamp(230px,39dvh,440px)}
 #setup form{display:flex;gap:12px;align-items:end;justify-content:center;margin:18px auto 6px}
@@ -15,7 +15,7 @@ progress{width:min(25%,135px);height:9px;accent-color:#7050ce}
 #record{background:#e9e4ff;color:#573eb4}.recording #record{background:#cc3260;color:white}
 #retry{display:flex;margin:auto}#note{margin:12px auto 4px;white-space:pre-line}
 @media(max-width:640px){
- header a:nth-child(2),header button{font-size:12px}
+ .academyHome,header button{font-size:12px}
  #card{padding:14px 12px 12px}#friend{padding-top:37px;height:clamp(190px,33dvh,330px)}
  #setup h1{font-size:23px}#setup form{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0 0}
  #setup #select{grid-template-columns:1fr 1.2fr 1fr}
@@ -26,8 +26,10 @@ progress{width:min(25%,135px);height:9px;accent-color:#7050ce}
  #ask{font-size:21px}#reaction{margin-top:7px}.privacy{margin-top:7px}#note{margin:6px auto}
 }
 @media(max-height:700px){header{height:46px}#friend{height:175px}#card{padding:10px}#reaction{font-size:16px}#ask{font-size:19px}}
-.badge{display:inline-block;margin-left:3px;vertical-align:middle;padding:4px 8px;border-radius:99px;background:#e9e4ff;color:#5234a3;font-size:11px;line-height:1.2;font-weight:820;letter-spacing:.04em;white-space:nowrap}
-header a:first-child{gap:4px}
+#talkHome{min-height:44px}
+#talkHome img,#setup h1 img{display:block;height:auto;max-width:100%}
+#talkHome img{width:clamp(182px,57vw,260px)}
+#setup h1 img{width:clamp(214px,63vw,338px);margin:auto}
 #goal{margin:10px auto 4px;font-size:15px;line-height:1.55;color:#56477a;text-wrap:balance}
 #hintSpace,#report{width:min(100%,780px);margin:12px auto}
 #hintSpace{display:grid;min-height:152px;align-content:center;pointer-events:none}
@@ -69,15 +71,13 @@ body:has(#report:not([hidden])) #friend{height:175px}
  #goal{font-size:14px}
  #setup #select{grid-template-columns:1fr 1.25fr 1fr}
  header{gap:3px}
- header a:first-child{gap:1px}
- .badge{font-size:10px;padding:4px 6px}
  #connection{white-space:nowrap}
  #card{margin-bottom:9px}
  #compose{margin-top:2px}
  .info{font-size:11px}
  #record,#send{flex-shrink:0}
 }
-@media(max-width:380px){header strong{font-size:16px}header a:nth-child(2),header button{font-size:11px}header button{padding:3px}#setup label{font-size:11px}#setup select{font-size:14px}#setup #select{grid-template-columns:1fr 1.2fr .9fr}}
+@media(max-width:380px){.academyHome,header button{font-size:11px}header button{padding:3px}#setup label{font-size:11px}#setup select{font-size:14px}#setup #select{grid-template-columns:1fr 1.2fr .9fr}}
 @media(max-height:540px){#hintSpace{min-height:156px}#friend{height:153px}#answer:focus{scroll-margin-bottom:44px}}
 #cancelRecording{display:block;margin:auto;padding:8px 15px;background:#eeeafa;color:#553993}
 
